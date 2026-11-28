@@ -5,6 +5,7 @@ import coffeeBeans from "@Components/Assets/coffee-beans.jpg";
 import coffeeShop from "@Components/Assets/coffee-shop.jpg";
 import heroCoffee from "@Components/Assets/hero-coffee.jpg";
 import { Separator } from "@Components/ui/separator";
+import { Card } from "@Components/ui/card";
 
 const partners = [
   "PERTAMINA",
@@ -26,7 +27,7 @@ export default function Home() {
       description="Ekosistem digital untuk eksplorasi katalog kopi, layanan agronomi, outlet mitra, dan riset industri kopi Indonesia."
     >
       <section className="mx-auto max-w-7xl px-6 pt-4">
-        <div className="relative overflow-hidden rounded-3xl">
+        <Card className="relative overflow-hidden rounded-3xl p-0 py-0 border-0 ring-0 shadow-xl">
           <img
             src={heroCoffee}
             alt="Indonesia Coffee Center"
@@ -108,7 +109,7 @@ export default function Home() {
               <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 ease-out group-hover:translate-x-1" />
             </Link>
           </div>
-        </div>
+        </Card>
       </section>
 
       <section className="mx-auto max-w-7xl px-6 py-12">
