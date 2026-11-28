@@ -1,7 +1,7 @@
 import { Link } from "@inertiajs/react";
 import { BadgeCheck, BookOpen, Coffee, FlaskConical, Sprout, Truck } from "lucide-react";
-import AppLayout from "../../Layouts/AppLayout";
-import PageHero from "../../Components/Shared/PageHero";
+import AppLayout from "@Layouts/AppLayout";
+import PageHero from "@Components/Shared/PageHero";
 
 const services = [
   {

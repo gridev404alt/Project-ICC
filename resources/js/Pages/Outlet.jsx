@@ -1,6 +1,6 @@
 import { Clock, MapPin, Phone } from "lucide-react";
-import AppLayout from "../../Layouts/AppLayout";
-import PageHero from "../../Components/Shared/PageHero";
+import AppLayout from "@Layouts/AppLayout";
+import PageHero from "@Components/Shared/PageHero";
 
 const outlets = [
   {

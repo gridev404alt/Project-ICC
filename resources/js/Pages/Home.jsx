@@ -1,9 +1,9 @@
 import { Link } from "@inertiajs/react";
 import { ArrowRight, BadgeCheck, ChevronLeft, ChevronRight } from "lucide-react";
-import AppLayout from "../../Layouts/AppLayout";
-import coffeeBeans from "../../Components/Assets/coffee-beans.jpg";
-import coffeeShop from "../../Components/Assets/coffee-shop.jpg";
-import heroCoffee from "../../Components/Assets/hero-coffee.jpg";
+import AppLayout from "@Layouts/AppLayout";
+import coffeeBeans from "@Components/Assets/coffee-beans.jpg";
+import coffeeShop from "@Components/Assets/coffee-shop.jpg";
+import heroCoffee from "@Components/Assets/hero-coffee.jpg";
 
 const partners = [
   "PERTAMINA",
@@ -21,7 +21,7 @@ const partners = [
 export default function Home() {
   return (
     <AppLayout
-      title="Indonesia Coffee Center - Menghubungkan Rasa Kopi Nusantara"
+      title="Home - Indonesia Coffee Center"
       description="Ekosistem digital untuk eksplorasi katalog kopi, layanan agronomi, outlet mitra, dan riset industri kopi Indonesia."
     >
       <section className="mx-auto max-w-7xl px-6 pt-4">

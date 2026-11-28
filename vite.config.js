@@ -1,3 +1,4 @@
+import path from "path";
 import { defineConfig } from "vite";
 import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
@@ -12,4 +13,12 @@ export default defineConfig({
       refresh: true,
     }),
   ],
+  resolve: {
+    alias: {
+      "@Components": path.resolve(import.meta.dirname, "./resources/js/Components"),
+      "@Layouts": path.resolve(import.meta.dirname, "./resources/js/Layouts"),
+      "@": path.resolve(import.meta.dirname, "./resources/js/Pages"),
+    },
+    dedupe: ["react", "react-dom"],
+  },
 });

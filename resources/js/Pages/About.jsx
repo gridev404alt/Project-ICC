@@ -1,6 +1,6 @@
 import { Globe2, Leaf, Target, Users } from "lucide-react";
-import AppLayout from "../../Layouts/AppLayout";
-import PageHero from "../../Components/Shared/PageHero";
+import AppLayout from "@Layouts/AppLayout";
+import PageHero from "@Components/Shared/PageHero";
 
 const values = [
   {

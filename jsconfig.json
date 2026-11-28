@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@Components/*": ["resources/js/Components/*"],
+      "@Layouts/*": ["resources/js/Layouts/*"],
+      "@/*": ["resources/js/Pages/*"]
+    },
+    "jsx": "react-jsx"
+  },
+  "include": ["resources/js/**/*"]
+}
