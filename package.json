@@ -5,16 +5,19 @@
     "dev": "concurrently \"php artisan serve --port=8081\" \"npm run dev:vite\"",
     "dev:vite": "vite",
     "build": "vite build",
-    "format": "prettier --write .",
-    "format:check": "prettier --check .",
-    "format:php": "vendor/bin/pint",
-    "format:all": "prettier --write . && vendor/bin/pint"
+    "lint": "eslint resources/js/ --max-warnings 0",
+    "lint:fix": "eslint resources/js/ --fix"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@tailwindcss/vite": "^4.3.0",
     "@vitejs/plugin-react": "^5.0.0",
     "axios": "^1.7.4",
     "concurrently": "^9.0.1",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.14.0",
     "laravel-vite-plugin": "^1.2.0",
     "prettier": "^3.10.1",
     "tailwindcss": "^4.3.0",
