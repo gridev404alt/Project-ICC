@@ -45,7 +45,7 @@ export default function Service() {
       description="Layanan ICC meliputi agronomi, quality control, logistik, edukasi, dan kemitraan roastery."
     >
       <PageHero
-        eyebrow="Layanan Kami"
+        page="Layanan Kami"
         title="Solusi Terintegrasi Industri Kopi"
         description="Indonesia Coffee Center menyediakan layanan terintegrasi mulai dari hulu hingga hilir untuk petani, roastery, dan outlet."
       />
@@ -92,14 +92,14 @@ export default function Service() {
 
       {/* Call to Action Section */}
       <section className="mx-auto max-w-7xl px-6 py-12">
-        <Card className="rounded-3xl border border-border bg-card p-8 text-center shadow-xs ring-0 md:p-12">
+        <Card className="mx-auto sm:w-[80%] rounded-3xl border border-border bg-card p-6 text-center shadow-xs ring-0 sm:p-6 md:p-10">
           <CardTitle className="text-2xl font-semibold text-card-foreground md:text-3xl">
             Tertarik menjadi mitra ICC?
           </CardTitle>
-          <CardDescription className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground">
+          <CardDescription className="mx-auto max-w-xl text-sm leading-relaxed text-muted-foreground">
             Tim kami siap membantu merancang skema kemitraan yang sesuai kebutuhan bisnis Anda.
           </CardDescription>
-          <div className="mt-6 flex justify-center">
+          <div className="mt-4 flex justify-center">
             <Button
               asChild
               size="lg"
