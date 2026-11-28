@@ -4,6 +4,7 @@ import AppLayout from "@Layouts/AppLayout";
 import coffeeBeans from "@Components/Assets/coffee-beans.jpg";
 import coffeeShop from "@Components/Assets/coffee-shop.jpg";
 import heroCoffee from "@Components/Assets/hero-coffee.jpg";
+import { Separator } from "@Components/ui/separator";
 
 const partners = [
   "PERTAMINA",
@@ -85,14 +86,26 @@ export default function Home() {
           </div>
 
           <div className="absolute bottom-5 right-6 hidden items-center gap-6 text-sm text-white md:flex">
-            <Link href="/service" className="flex items-center gap-1 hover:text-primary">
-              Service <ArrowRight className="h-3.5 w-3.5" />
+            <Link
+              href="/service"
+              className="group flex items-center gap-1.5 transition-colors hover:text-primary"
+            >
+              <span>Service</span>
+              <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 ease-out group-hover:translate-x-1" />
             </Link>
-            <Link href="/outlet" className="flex items-center gap-1 hover:text-primary">
-              Outlet Kami <ArrowRight className="h-3.5 w-3.5" />
+            <Link
+              href="/outlet"
+              className="group flex items-center gap-1.5 transition-colors hover:text-primary"
+            >
+              <span>Outlet Kami</span>
+              <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 ease-out group-hover:translate-x-1" />
             </Link>
-            <Link href="/contact" className="flex items-center gap-1 hover:text-primary">
-              Hubungi Kami <ArrowRight className="h-3.5 w-3.5" />
+            <Link
+              href="/contact"
+              className="group flex items-center gap-1.5 transition-colors hover:text-primary"
+            >
+              <span>Hubungi Kami</span>
+              <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 ease-out group-hover:translate-x-1" />
             </Link>
           </div>
         </div>
@@ -101,7 +114,7 @@ export default function Home() {
       <section className="mx-auto max-w-7xl px-6 py-12">
         <div className="grid grid-cols-1 items-center gap-6 md:grid-cols-3">
           <p className="text-sm text-foreground">ICC @2026</p>
-          <div className="h-px w-full bg-foreground/40" />
+          <Separator className="h-px bg-foreground/40" />
           <p className="text-sm leading-relaxed text-foreground/80">
             Perjalanan panjang kami untuk senantiasa berbakti bagi negeri, memberikan kontribusi
             terbaik di setiap kepingan kopi yang Anda terima hari ini.
