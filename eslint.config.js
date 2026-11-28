@@ -28,7 +28,13 @@ export default [
     rules: {
       ...js.configs.recommended.rules,
       ...reactHooks.configs.recommended.rules,
-      "no-unused-vars": ["warn", { argsIgnorePattern: "^_" }],
+      "no-unused-vars": [
+        "warn",
+        {
+          argsIgnorePattern: "^_",
+          varsIgnorePattern: "^(React|_)",
+        },
+      ],
     },
   },
   eslintConfigPrettier, // Pastikan tidak ada konflik dengan Prettier
