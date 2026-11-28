@@ -15,8 +15,7 @@ class ListNewsCategories extends ListRecords
         return [
             CreateAction::make()
                 ->label('Add News Category')
-                ->icon('heroicon-o-plus-circle')
-            ,
+                ->icon('heroicon-o-plus-circle'),
         ];
     }
 }

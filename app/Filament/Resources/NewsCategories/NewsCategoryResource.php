@@ -22,13 +22,16 @@ class NewsCategoryResource extends Resource
 
     protected static ?int $navigationSort = 2;
 
-    protected static string | \UnitEnum | null $navigationGroup = 'Manage Data';
+    protected static string|\UnitEnum|null $navigationGroup = 'Manage Data';
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $pluralModelLabel = 'Overview News Category';
+
     protected static ?string $navigationLabel = 'News Category';
+
     protected static ?string $breadcrumb = 'News Category';
+
     protected static ?string $modelLabel = 'News Category';
 
     protected static ?string $recordTitleAttribute = 'name_id';
@@ -61,9 +64,8 @@ class NewsCategoryResource extends Resource
 
     public static function getRecordRouteBindingEloquentQuery(): Builder
     {
-        return parent::getRecordRouteBindingEloquentQuery()
-            ->withoutGlobalScopes([
-                SoftDeletingScope::class,
-            ]);
+        return parent::getRecordRouteBindingEloquentQuery()->withoutGlobalScopes(
+            [SoftDeletingScope::class],
+        );
     }
 }

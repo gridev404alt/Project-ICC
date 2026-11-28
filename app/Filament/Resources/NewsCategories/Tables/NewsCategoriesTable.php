@@ -26,14 +26,12 @@ class NewsCategoriesTable
                     ->sortable(),
                 TextColumn::make('selected_filter')
                     ->label('Sort Filter')
-                    ->badge() 
+                    ->badge()
                     ->color('info')
                     ->searchable()
                     ->sortable(),
             ])
-            ->filters([
-                TrashedFilter::make(),
-            ])
+            ->filters([TrashedFilter::make()])
 
             ->recordActions([
                 EditAction::make(),
@@ -41,7 +39,7 @@ class NewsCategoriesTable
                 DeleteAction::make(),
                 ForceDeleteAction::make(),
             ])
-            
+
             ->toolbarActions([
                 BulkActionGroup::make([
                     DeleteBulkAction::make(),

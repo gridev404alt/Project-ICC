@@ -3,7 +3,6 @@
 namespace Database\Seeders;
 
 use App\Models\User;
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
 class UserSeeder extends Seeder
@@ -13,7 +12,7 @@ class UserSeeder extends Seeder
      */
     public function run(): void
     {
-        $userData =  [
+        $userData = [
             [
                 'name' => 'Nama Blogger',
                 'phone' => '082233445577',
@@ -21,7 +20,7 @@ class UserSeeder extends Seeder
                 'email' => 'blogger@example.com',
                 'password' => bcrypt('password'),
                 'address' => 'Jl. Raya No. 1',
-                'image' => null, 
+                'image' => null,
             ],
         ];
 

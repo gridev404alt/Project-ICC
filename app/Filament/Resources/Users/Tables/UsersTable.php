@@ -17,20 +17,15 @@ class UsersTable
         return $table
             ->columns([
                 ImageColumn::make('image'),
-                TextColumn::make('name')
-                    ->sortable()
-                    ->searchable(),
-                TextColumn::make('email')
-                    ->sortable()
-                    ->searchable(),
-                TextColumn::make('phone')
-                    ->sortable()
-                    ->searchable(),
+                TextColumn::make('name')->sortable()->searchable(),
+                TextColumn::make('email')->sortable()->searchable(),
+                TextColumn::make('phone')->sortable()->searchable(),
                 TextColumn::make('address')
                     ->label('Address')
                     ->sortable()
                     ->searchable()
-                    ->html()->wrap(),
+                    ->html()
+                    ->wrap(),
                 TextColumn::make('role')
                     ->searchable()
                     ->toggleable(isToggledHiddenByDefault: true),
@@ -47,14 +42,9 @@ class UsersTable
             ->filters([
                 //
             ])
-            ->recordActions([
-                EditAction::make(),
-                DeleteAction::make(),
-            ])
+            ->recordActions([EditAction::make(), DeleteAction::make()])
             ->toolbarActions([
-                BulkActionGroup::make([
-                    DeleteBulkAction::make(),
-                ]),
+                BulkActionGroup::make([DeleteBulkAction::make()]),
             ]);
     }
 }

@@ -9,7 +9,5 @@ class NewsCategory extends Model
 {
     use SoftDeletes;
 
-    protected $fillable = [
-        'name', 'selected_filter'
-    ];
+    protected $fillable = ['name', 'selected_filter'];
 }

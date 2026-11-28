@@ -3,7 +3,6 @@
 namespace Database\Seeders;
 
 use App\Models\NewsCategory;
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
 class NewsCategorySeeder extends Seeder
@@ -13,7 +12,7 @@ class NewsCategorySeeder extends Seeder
      */
     public function run(): void
     {
-        $newsCategoryData =  [
+        $newsCategoryData = [
             [
                 'name' => 'Pasar',
                 'selected_filter' => 'market',
@@ -27,5 +26,5 @@ class NewsCategorySeeder extends Seeder
         foreach ($newsCategoryData as $data) {
             NewsCategory::create($data);
         }
-    } 
+    }
 }

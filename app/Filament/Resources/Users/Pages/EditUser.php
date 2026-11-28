@@ -15,8 +15,7 @@ class EditUser extends EditRecord
     protected function getHeaderActions(): array
     {
         return [
-            DeleteAction::make()
-                ->icon('heroicon-o-trash'),
+            DeleteAction::make()->icon('heroicon-o-trash'),
             ForceDeleteAction::make(),
             RestoreAction::make(),
         ];
