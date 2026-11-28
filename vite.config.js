@@ -17,6 +17,7 @@ export default defineConfig({
     alias: {
       "@Components": path.resolve(import.meta.dirname, "./resources/js/Components"),
       "@Layouts": path.resolve(import.meta.dirname, "./resources/js/Layouts"),
+      "@Lib": path.resolve(import.meta.dirname, "./resources/js/Lib"),
       "@": path.resolve(import.meta.dirname, "./resources/js/Pages"),
     },
     dedupe: ["react", "react-dom"],
