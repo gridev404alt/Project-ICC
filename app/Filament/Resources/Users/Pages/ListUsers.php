@@ -14,7 +14,7 @@ class ListUsers extends ListRecords
     {
         return [
             CreateAction::make()
-                ->label('Create New') 
+                ->label('Add User') 
                 ->icon('heroicon-o-plus-circle')
         ];
     }
