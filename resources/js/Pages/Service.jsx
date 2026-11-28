@@ -39,7 +39,7 @@ const services = [
 export default function Service() {
   return (
     <AppLayout
-      title="Service - Indonesia Coffee Center"
+      title="Service"
       description="Layanan ICC meliputi agronomi, quality control, logistik, edukasi, dan kemitraan roastery."
     >
       <PageHero

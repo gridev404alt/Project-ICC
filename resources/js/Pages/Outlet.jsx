@@ -50,7 +50,7 @@ const outlets = [
 export default function Outlet() {
   return (
     <AppLayout
-      title="Outlet - Indonesia Coffee Center"
+      title="Outlet"
       description="Temukan outlet dan roastery mitra Indonesia Coffee Center di berbagai kota di Indonesia."
     >
       <PageHero

@@ -56,7 +56,7 @@ const beans = [
 export default function Catalog() {
   return (
     <AppLayout
-      title="Catalog - Indonesia Coffee Center"
+      title="Catalog"
       description="Jelajahi katalog green beans kopi Indonesia lengkap dengan skor cupping dan profil proses."
     >
       <PageHero

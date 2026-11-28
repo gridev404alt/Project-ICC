@@ -21,7 +21,7 @@ const partners = [
 export default function Home() {
   return (
     <AppLayout
-      title="Home - Indonesia Coffee Center"
+      title="Home"
       description="Ekosistem digital untuk eksplorasi katalog kopi, layanan agronomi, outlet mitra, dan riset industri kopi Indonesia."
     >
       <section className="mx-auto max-w-7xl px-6 pt-4">

@@ -47,7 +47,7 @@ export default function Blog() {
 
   return (
     <AppLayout
-      title="Blog - Indonesia Coffee Center"
+      title="Blog"
       description="Artikel dan jurnal seputar tren pasar kopi dunia, riset metode fermentasi, dan tips produktivitas bagi petani lokal."
     >
       <PageHero

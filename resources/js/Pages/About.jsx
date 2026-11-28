@@ -28,7 +28,7 @@ const values = [
 export default function About() {
   return (
     <AppLayout
-      title="About - Indonesia Coffee Center"
+      title="About"
       description="Mengenal Indonesia Coffee Center: visi, misi, dan komitmen menghubungkan ekosistem kopi nusantara dari hulu ke hilir."
     >
       <PageHero

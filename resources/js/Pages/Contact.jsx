@@ -5,7 +5,7 @@ import PageHero from "@Components/Shared/PageHero";
 export default function Contact() {
   return (
     <AppLayout
-      title="Contact - Indonesia Coffee Center"
+      title="Contact"
       description="Hubungi tim Indonesia Coffee Center untuk kemitraan, konsultasi, atau pertanyaan seputar layanan kami."
     >
       <PageHero
