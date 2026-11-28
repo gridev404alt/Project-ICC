@@ -81,7 +81,7 @@ export default function Contact() {
                 <CardTitle className="text-2xl font-semibold text-card-foreground md:text-3xl">
                   Kirim pesan
                 </CardTitle>
-                <CardDescription className="mt-2 text-sm text-muted-foreground">
+                <CardDescription className="mt-5 text-sm text-muted-foreground">
                   Isi formulir di bawah dan tim kami akan menghubungi Anda kembali.
                 </CardDescription>
               </div>
