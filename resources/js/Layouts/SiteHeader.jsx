@@ -1,11 +1,32 @@
-import { Facebook, Instagram, Menu, Music2, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Link, usePage } from "@inertiajs/react";
 import { useState } from "react";
 import { Card } from "@Components/ui/card";
 import { Button } from "@Components/ui/button";
 import { Badge } from "@Components/ui/badge";
 import { Separator } from "@Components/ui/separator";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@Components/ui/dropdown-menu";
 import { cn } from "@Lib/Utils";
+import { useLanguage } from "../i18n";
+import flagId from "@Components/Assets/flag-id.png";
+import flagEn from "@Components/Assets/flag-en.png";
+
+const languages = ["id", "en"];
+
+const flagMap = {
+  id: flagId,
+  en: flagEn,
+};
+
+const LANGUAGE_LABELS = {
+  id: "Indonesia",
+  en: "English",
+};
 
 const navItems = [
   { label: "Home", href: "/" },
@@ -20,11 +41,12 @@ const navItems = [
 export default function SiteHeader() {
   const [isOpen, setIsOpen] = useState(false);
   const { url } = usePage();
+  const { currentLocale, changeLanguage } = useLanguage();
 
   return (
     <header className="sticky top-0 z-50 bg-background/85 backdrop-blur-md">
       <div className="mx-auto max-w-7xl px-6">
-        <div className="flex h-20 items-center justify-between gap-6">
+        <div className="flex h-16 items-center justify-between gap-6">
           <Link href="/" className="flex items-center gap-3">
             <div className="flex h-10 w-12 items-center justify-center rounded-md border border-secondary/20 bg-white/60">
               <span className="font-bold tracking-tighter text-secondary">/CC</span>
@@ -62,11 +84,46 @@ export default function SiteHeader() {
             })}
           </nav>
 
-          {/* Desktop Socials */}
-          <div className="hidden items-center gap-2 rounded-full bg-secondary px-4 py-2 text-primary-foreground md:flex">
-            <Instagram className="h-4 w-4" />
-            <Music2 className="h-4 w-4" />
-            <Facebook className="h-4 w-4" />
+          {/* Language Switcher */}
+          <div className="hidden md:flex items-center gap-3">
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button
+                  variant="outline"
+                  size="sm"
+                  className="h-8 px-3 text-xs font-medium gap-2 border-border/70 hover:bg-muted/80 shadow-none cursor-pointer rounded-3xl"
+                  aria-label="Switch Language"
+                >
+                  <img
+                    src={flagMap[currentLocale]}
+                    alt={LANGUAGE_LABELS[currentLocale]}
+                    className="h-3.5 w-5 rounded-xs object-cover"
+                  />
+                  <span className="font-semibold uppercase">{currentLocale}</span>
+                </Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end" className="w-36">
+                {languages.map((lang) => (
+                  <DropdownMenuItem
+                    key={lang}
+                    onClick={() => changeLanguage(lang)}
+                    className={`text-xs cursor-pointer flex items-center justify-between ${
+                      currentLocale === lang ? "font-semibold text-primary" : ""
+                    }`}
+                  >
+                    <span className="flex items-center gap-2">
+                      <img
+                        src={flagMap[lang]}
+                        alt={LANGUAGE_LABELS[lang]}
+                        className="h-3.5 w-5 rounded-xs object-cover"
+                      />
+                      <span>{LANGUAGE_LABELS[lang]}</span>
+                    </span>
+                    {currentLocale === lang && <span className="text-[10px] text-primary">✓</span>}
+                  </DropdownMenuItem>
+                ))}
+              </DropdownMenuContent>
+            </DropdownMenu>
           </div>
 
           {/* Mobile Hamburger Toggle */}
@@ -75,7 +132,7 @@ export default function SiteHeader() {
             variant="outline"
             size="icon"
             onClick={() => setIsOpen((open) => !open)}
-            className="h-11 w-11 rounded-xl border-border bg-background/80 text-foreground transition hover:bg-muted md:hidden"
+            className="h-10 w-10 rounded-xl border-border bg-background/80 text-foreground transition hover:bg-muted md:hidden"
             aria-label="Toggle navigation"
             aria-expanded={isOpen}
           >
@@ -92,7 +149,7 @@ export default function SiteHeader() {
         <>
           {/* Backdrop overlay */}
           <div
-            className="fixed inset-0 top-20 z-40 bg-black/40 backdrop-blur-xs md:hidden"
+            className="fixed inset-0 top-16 z-40 bg-black/40 backdrop-blur-xs md:hidden"
             onClick={() => setIsOpen(false)}
             aria-hidden="true"
           />
@@ -122,23 +179,34 @@ export default function SiteHeader() {
                 })}
               </nav>
 
-              {/* Separator Divider */}
-              <Separator className="my-3" />
+              <Separator />
 
-              {/* Social Media Links */}
-              <div className="flex items-center justify-between rounded-xl bg-secondary px-4 py-3 text-secondary-foreground">
-                <span className="text-xs font-medium opacity-90">Sosial Media</span>
-                <div className="flex items-center gap-4">
-                  <a href="#" aria-label="Instagram" className="transition hover:opacity-80">
-                    <Instagram className="h-4 w-4" />
-                  </a>
-                  <a href="#" aria-label="TikTok" className="transition hover:opacity-80">
-                    <Music2 className="h-4 w-4" />
-                  </a>
-                  <a href="#" aria-label="Facebook" className="transition hover:opacity-80">
-                    <Facebook className="h-4 w-4" />
-                  </a>
-                </div>
+              {/* Mobile Language Switcher */}
+              <div className="flex gap-2.5 border-border/60">
+                {languages.map((lang) => (
+                  <Button
+                    key={lang}
+                    type="button"
+                    variant={currentLocale === lang ? "default" : "outline"}
+                    onClick={() => {
+                      changeLanguage(lang);
+                      setIsOpen(false);
+                    }}
+                    className={cn(
+                      "flex-1 h-9 flex items-center justify-center gap-2 rounded-md text-xs font-semibold cursor-pointer shadow-none transition-colors",
+                      currentLocale === lang
+                        ? "bg-primary text-primary-foreground hover:bg-primary/90"
+                        : "border-border bg-card text-muted-foreground hover:bg-muted hover:text-foreground",
+                    )}
+                  >
+                    <img
+                      src={flagMap[lang]}
+                      alt={LANGUAGE_LABELS[lang]}
+                      className="h-3.5 w-5 rounded-xs object-cover"
+                    />
+                    <span>{LANGUAGE_LABELS[lang]}</span>
+                  </Button>
+                ))}
               </div>
             </Card>
           </div>
