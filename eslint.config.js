@@ -5,15 +5,22 @@ import eslintConfigPrettier from "eslint-config-prettier";
 
 export default [
   {
-    ignores: ["vendor/**", "public/**", "node_modules/**"],
+    ignores: [
+      "vendor/**",
+      "public/**",
+      "node_modules/**",
+      "storage/**",
+      "bootstrap/ssr/**",
+    ],
   },
   {
-    files: ["resources/js/**/*.{js,jsx}"],
+    files: ["**/*.{js,jsx}"],
     languageOptions: {
       ecmaVersion: "latest",
       sourceType: "module",
       globals: {
         ...globals.browser,
+        ...globals.node,
         route: "readonly", // Helper Ziggy Routes Laravel
       },
       parserOptions: {
@@ -28,6 +35,7 @@ export default [
     rules: {
       ...js.configs.recommended.rules,
       ...reactHooks.configs.recommended.rules,
+      "no-undef": "error",
       "no-unused-vars": [
         "warn",
         {

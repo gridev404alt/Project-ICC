@@ -1,37 +1,7 @@
-import { Globe2, Leaf, Target, Users } from "lucide-react";
 import AppLayout from "@Layouts/AppLayout";
 import PageHero from "@Components/Shared/PageHero";
+import { Missions, Values } from "@Constants/index";
 import { Card, CardContent, CardDescription, CardTitle } from "@Components/ui/card";
-
-const values = [
-  {
-    icon: Leaf,
-    title: "Keberlanjutan",
-    desc: "Mendukung praktik pertanian kopi yang berkelanjutan dan ramah lingkungan.",
-  },
-  {
-    icon: Globe2,
-    title: "Jangkauan Global",
-    desc: "Menghubungkan kopi nusantara dengan pasar dunia melalui ekosistem digital.",
-  },
-  {
-    icon: Users,
-    title: "Pemberdayaan Petani",
-    desc: "Memberi akses, edukasi, dan harga yang adil bagi petani kopi Indonesia.",
-  },
-  {
-    icon: Target,
-    title: "Kualitas Terbaik",
-    desc: "Kurasi katalog dengan standar cupping internasional di setiap kepingannya.",
-  },
-];
-
-const missionItems = [
-  "Mengkurasi katalog green beans berstandar internasional.",
-  "Memberdayakan petani dengan teknologi agronomi modern.",
-  "Membangun jaringan outlet dan roastery mitra di seluruh Indonesia.",
-  "Menerbitkan riset dan artikel edukatif seputar industri kopi.",
-];
 
 export default function About() {
   return (
@@ -40,7 +10,7 @@ export default function About() {
       description="Mengenal Indonesia Coffee Center: visi, misi, dan komitmen menghubungkan ekosistem kopi nusantara dari hulu ke hilir."
     >
       <PageHero
-        eyebrow="About ICC"
+        page="About ICC"
         title="Gerbang digital komoditas kopi nusantara"
         description="Indonesia Coffee Center hadir sebagai jembatan antara petani, roastery, outlet, dan penikmat kopi di seluruh Indonesia."
       />
@@ -66,7 +36,7 @@ export default function About() {
             </CardTitle>
             <CardContent className="mt-4 p-0">
               <ul className="space-y-3.5 text-sm leading-relaxed text-card-foreground/85">
-                {missionItems.map((mission) => (
+                {Missions.map((mission) => (
                   <li key={mission} className="flex items-start gap-3">
                     <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
                     <span>{mission}</span>
@@ -82,7 +52,7 @@ export default function About() {
       <section className="mx-auto max-w-7xl px-6 py-12">
         <h2 className="text-2xl font-semibold text-foreground">Nilai yang kami pegang</h2>
         <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {values.map((value) => (
+          {Values.map((value) => (
             <Card
               key={value.title}
               className="group rounded-3xl border border-border bg-card p-6 shadow-xs ring-0 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-lg"

@@ -7,19 +7,7 @@ import heroCoffee from "@Components/Assets/hero-coffee.jpg";
 import { Separator } from "@Components/ui/separator";
 import { Card } from "@Components/ui/card";
 import { Button } from "@Components/ui/button";
-
-const partners = [
-  "PERTAMINA",
-  "MIND ID",
-  "Telkom Indonesia",
-  "Garuda Indonesia",
-  "BTN",
-  "DJARUM",
-  "gojek",
-  "BNI",
-  "bulog",
-  "ID FOOD",
-];
+import { Partners } from "@Constants/Partners";
 
 export default function Home() {
   return (
@@ -256,7 +244,7 @@ export default function Home() {
         </p>
         <Card className="rounded-3xl border-0 bg-primary px-8 py-10 shadow-lg ring-0">
           <div className="grid grid-cols-2 items-center gap-4 sm:grid-cols-3 md:grid-cols-5">
-            {partners.map((partner) => (
+            {Partners.map((partner) => (
               <div
                 key={partner}
                 className="flex h-12 items-center justify-center rounded-2xl bg-white/10 px-4 text-center text-sm font-semibold tracking-wider text-primary-foreground backdrop-blur-xs transition-all duration-200 hover:bg-white/20 hover:scale-105"

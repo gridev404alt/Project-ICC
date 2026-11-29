@@ -4,57 +4,7 @@ import PageHero from "@Components/Shared/PageHero";
 import { Card, CardContent, CardDescription, CardTitle } from "@Components/ui/card";
 import { Badge } from "@Components/ui/badge";
 import { Separator } from "@Components/ui/separator";
-
-const beans = [
-  {
-    name: "Gayo Wine",
-    origin: "Aceh",
-    process: "Natural",
-    elevation: "1.400 mdpl",
-    score: 86.5,
-    notes: "Wine, blackberry, dark chocolate",
-  },
-  {
-    name: "Mandheling Lintong",
-    origin: "Sumatera Utara",
-    process: "Full Wash",
-    elevation: "1.200 mdpl",
-    score: 85.0,
-    notes: "Earthy, cedar, tobacco, brown sugar",
-  },
-  {
-    name: "Kintamani Honey",
-    origin: "Bali",
-    process: "Honey",
-    elevation: "1.300 mdpl",
-    score: 85.75,
-    notes: "Citrus, jasmine, honey sweetness",
-  },
-  {
-    name: "Toraja Sapan",
-    origin: "Sulawesi Selatan",
-    process: "Full Wash",
-    elevation: "1.500 mdpl",
-    score: 86.0,
-    notes: "Cocoa, spice, bright acidity",
-  },
-  {
-    name: "Java Preanger",
-    origin: "Jawa Barat",
-    process: "Natural",
-    elevation: "1.250 mdpl",
-    score: 84.5,
-    notes: "Caramel, nutty, mellow",
-  },
-  {
-    name: "Flores Bajawa",
-    origin: "Nusa Tenggara Timur",
-    process: "Full Wash",
-    elevation: "1.350 mdpl",
-    score: 85.25,
-    notes: "Floral, vanilla, citrus",
-  },
-];
+import { Beans } from "@Constants/Beans";
 
 export default function Catalog() {
   return (
@@ -69,7 +19,7 @@ export default function Catalog() {
       />
       <section className="mx-auto max-w-7xl px-6 py-12">
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {beans.map((bean) => (
+          {Beans.map((bean) => (
             <Card
               key={bean.name}
               className="group flex flex-col overflow-hidden rounded-3xl border border-border bg-card p-0 shadow-xs ring-0 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-xl"
