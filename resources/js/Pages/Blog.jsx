@@ -1,6 +1,9 @@
 import { ArrowRight } from "lucide-react";
 import AppLayout from "@Layouts/AppLayout";
 import PageHero from "@Components/Shared/PageHero";
+import { Card, CardDescription, CardTitle } from "@Components/ui/card";
+import { Badge } from "@Components/ui/badge";
+import { Separator } from "@Components/ui/separator";
 
 const articles = [
   {
@@ -58,11 +61,11 @@ export default function Blog() {
       <section className="mx-auto max-w-7xl px-6 py-12">
         <article className="grid items-stretch gap-0 overflow-hidden rounded-3xl border border-border md:grid-cols-2">
           <div className="bg-primary p-10 text-primary-foreground">
-            <p className="text-xs uppercase tracking-widest opacity-80">Featured - {feature.tag}</p>
-            <h2 className="mt-4 text-3xl font-semibold leading-tight md:text-4xl">
+            <Badge variant="secondary" className="text-xs uppercase tracking-widest opacity-80">Featured - {feature.tag}</Badge>
+            <CardTitle className="mt-4 text-3xl font-semibold leading-tight md:text-4xl">
               {feature.title}
-            </h2>
-            <p className="mt-4 text-sm leading-relaxed opacity-90">{feature.excerpt}</p>
+            </CardTitle>
+            <CardDescription className="mt-4 text-popover text-sm leading-relaxed opacity-90">{feature.excerpt}</CardDescription>
             <p className="mt-8 text-xs opacity-80">
               {feature.date} - {feature.read} read
             </p>
@@ -70,30 +73,54 @@ export default function Blog() {
           <div className="flex items-center justify-center bg-secondary p-10 text-secondary-foreground">
             <a
               href="#"
-              className="inline-flex items-center gap-2 rounded-full border border-primary px-6 py-3 text-sm font-medium text-primary transition hover:bg-primary hover:text-primary-foreground"
+              className="group inline-flex items-center gap-2 rounded-full border border-primary px-6 py-3 text-sm font-medium text-primary transition hover:bg-primary hover:text-primary-foreground"
             >
-              Baca artikel <ArrowRight className="h-4 w-4" />
+              <span>Baca artikel</span>
+              <ArrowRight className="h-4 w-4 transition-transform duration-300 ease-out group-hover:translate-x-1" />
             </a>
           </div>
         </article>
-        <div className="mt-8 grid gap-5 md:grid-cols-2">
+
+        {/* Article Grid */}
+        <div className="mt-8 grid gap-6 md:grid-cols-2">
           {rest.map((article) => (
-            <article
+            <Card
               key={article.title}
-              className="group flex flex-col gap-3 rounded-3xl border border-border p-6 transition hover:border-primary"
+              className="group flex flex-col justify-between rounded-3xl border border-border bg-card p-6 shadow-xs ring-0 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-xl sm:p-8"
             >
-              <p className="text-xs uppercase tracking-widest text-primary">{article.tag}</p>
-              <h3 className="text-xl font-semibold leading-snug text-foreground">
-                {article.title}
-              </h3>
-              <p className="text-sm leading-relaxed text-muted-foreground">{article.excerpt}</p>
-              <div className="mt-auto flex items-center justify-between pt-3 text-xs text-muted-foreground">
-                <span>
-                  {article.date} - {article.read} read
-                </span>
-                <ArrowRight className="h-4 w-4 text-primary transition group-hover:translate-x-1" />
+              <div>
+                <Badge
+                  variant="outline"
+                  className="rounded-full border-primary/20 bg-primary/10 text-xs font-semibold uppercase tracking-wider text-primary"
+                >
+                  {article.tag}
+                </Badge>
+
+                <CardTitle className="mt-4 text-xl font-semibold leading-snug text-card-foreground transition-colors group-hover:text-primary">
+                  {article.title}
+                </CardTitle>
+
+                <CardDescription className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                  {article.excerpt}
+                </CardDescription>
               </div>
-            </article>
+
+              <div className="mt-6 flex flex-col gap-4">
+                <Separator />
+                <div className="flex items-center justify-between text-xs text-muted-foreground">
+                  <span>
+                    {article.date} • {article.read} read
+                  </span>
+                  <a
+                    href="#"
+                    className="flex items-center gap-1.5 font-medium text-primary transition-colors hover:text-primary/80"
+                  >
+                    <span>Baca artikel</span>
+                    <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 ease-out group-hover:translate-x-1" />
+                  </a>
+                </div>
+              </div>
+            </Card>
           ))}
         </div>
       </section>
