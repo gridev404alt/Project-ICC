@@ -1,10 +1,27 @@
 {
   "Layout": {
     "nav": {
-
+      "home": "Home",
+      "about": "About",
+      "outlet": "Outlet",
+      "catalog": "Catalog",
+      "blog": "Blog",
+      "service": "Services",
+      "contact": "Contact",
+      "switchLanguage": "Switch Language",
+      "toggleNav": "Toggle navigation"
     },
     "footer": {
-
+      "brand": "Indonesia Coffee Center",
+      "description": "The digital gateway for archipelago coffee commodities, integrating upstream to downstream for a sustainable coffee ecosystem.",
+      "workshop": "Workshop",
+      "addressLine1": "Modern Agriculture Center Building, 1st & 2nd Floor",
+      "addressLine2": "Jl. Kopi Nusantara No. 10, Jakarta, Indonesia",
+      "contact": "Contact Information",
+      "email": "Email",
+      "phone": "Phone",
+      "fax": "Fax",
+      "copyright": "@2026 Indonesia Coffee Center (ICC)"
     }
   },
 

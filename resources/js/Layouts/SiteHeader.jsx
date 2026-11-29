@@ -12,7 +12,7 @@ import {
   DropdownMenuTrigger,
 } from "@Components/ui/dropdown-menu";
 import { cn } from "@Lib/Utils";
-import { useLanguage } from "../i18n";
+import { useTranslation } from "../i18n";
 import flagId from "@Components/Assets/flag-id.png";
 import flagEn from "@Components/Assets/flag-en.png";
 
@@ -28,20 +28,23 @@ const LANGUAGE_LABELS = {
   en: "English",
 };
 
-const navItems = [
-  { label: "Home", href: "/" },
-  { label: "About", href: "/about" },
-  { label: "Outlet", href: "/outlet" },
-  { label: "Catalog", href: "/catalog" },
-  { label: "Blog", href: "/blog" },
-  { label: "Service", href: "/service" },
-  { label: "Contact", href: "/contact" },
+const getNavItems = (t) => [
+  { label: t("nav.home"), href: "/" },
+  { label: t("nav.about"), href: "/about" },
+  { label: t("nav.outlet"), href: "/outlet" },
+  { label: t("nav.catalog"), href: "/catalog" },
+  { label: t("nav.blog"), href: "/blog" },
+  { label: t("nav.service"), href: "/service" },
+  { label: t("nav.contact"), href: "/contact" },
 ];
 
 export default function SiteHeader() {
   const [isOpen, setIsOpen] = useState(false);
   const { url } = usePage();
-  const { currentLocale, changeLanguage } = useLanguage();
+  const { t, i18n } = useTranslation("Layout");
+  const currentLocale = i18n.language;
+  const changeLanguage = i18n.changeLanguage;
+  const navItems = getNavItems(t);
 
   return (
     <header className="sticky top-0 z-50 bg-background/85 backdrop-blur-md">
@@ -92,7 +95,7 @@ export default function SiteHeader() {
                   variant="outline"
                   size="sm"
                   className="h-8 px-3 text-xs font-medium gap-2 border-border/70 hover:bg-muted/80 shadow-none cursor-pointer rounded-3xl"
-                  aria-label="Switch Language"
+                  aria-label={t("nav.switchLanguage")}
                 >
                   <img
                     src={flagMap[currentLocale]}
@@ -133,7 +136,7 @@ export default function SiteHeader() {
             size="icon"
             onClick={() => setIsOpen((open) => !open)}
             className="h-10 w-10 rounded-xl border-border bg-background/80 text-foreground transition hover:bg-muted md:hidden"
-            aria-label="Toggle navigation"
+            aria-label={t("nav.toggleNav")}
             aria-expanded={isOpen}
           >
             {isOpen ? <X className="h-5 w-5 text-primary" /> : <Menu className="h-5 w-5" />}

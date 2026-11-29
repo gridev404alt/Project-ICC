@@ -22,7 +22,7 @@ createInertiaApp({
         {
           locale: getSavedLocale(),
           fallbackLocale: "en",
-          files: import.meta.glob("/resources/js/i18n/locales/*.json"),
+          files: import.meta.glob("/resources/js/i18n/locales/*.json", { eager: true }),
         },
         createElement(App, props)
       )

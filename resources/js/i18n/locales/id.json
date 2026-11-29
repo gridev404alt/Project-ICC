@@ -1,10 +1,27 @@
 {
   "Layout": {
     "nav": {
-
+      "home": "Beranda",
+      "about": "Tentang Kami",
+      "outlet": "Outlet",
+      "catalog": "Katalog",
+      "blog": "Blog",
+      "service": "Layanan",
+      "contact": "Kontak",
+      "switchLanguage": "Ganti Bahasa",
+      "toggleNav": "Buka navigasi"
     },
     "footer": {
-
+      "brand": "Indonesia Coffee Center",
+      "description": "Gerbang digital komoditas kopi nusantara, mengintegrasikan hulu ke hilir untuk ekosistem kopi yang berkelanjutan.",
+      "workshop": "Workshop",
+      "addressLine1": "Gedung Pusat Agrikultur Modern, Lantai 1 dan 2",
+      "addressLine2": "Jl. Kopi Nusantara No. 10, Jakarta, Indonesia",
+      "contact": "Informasi Kontak",
+      "email": "Email",
+      "phone": "Telepon",
+      "fax": "Fax",
+      "copyright": "@2026 Indonesia Coffee Center (ICC)"
     }
   },
 
