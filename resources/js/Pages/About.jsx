@@ -8,6 +8,7 @@ export default function About() {
     <AppLayout
       title="About"
       description="Mengenal Indonesia Coffee Center: visi, misi, dan komitmen menghubungkan ekosistem kopi nusantara dari hulu ke hilir."
+      keywords="tentang icc, profil indonesia coffee center, visi misi icc, sejarah kopi indonesia, agrikultur kopi nusantara, industri kopi indonesia"
     >
       <PageHero
         page="About ICC"

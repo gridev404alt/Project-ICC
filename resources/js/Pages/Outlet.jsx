@@ -10,6 +10,7 @@ export default function Outlet() {
     <AppLayout
       title="Outlet"
       description="Temukan outlet dan roastery mitra Indonesia Coffee Center di berbagai kota di Indonesia."
+      keywords="outlet kopi icc, roastery mitra, kedai kopi mitra, lokasi outlet icc, jaringan coffee shop indonesia, coffee roaster jakarta"
     >
       <PageHero
         page="Outlet Kami"

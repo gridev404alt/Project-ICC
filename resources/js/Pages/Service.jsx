@@ -10,6 +10,7 @@ export default function Service() {
     <AppLayout
       title="Service"
       description="Layanan ICC meliputi agronomi, quality control, logistik, edukasi, dan kemitraan roastery."
+      keywords="layanan kopi icc, agronomi kopi, quality control cupping, logistik kopi, pelatihan barista roastery, sertifikasi kopi, konsultasi kopi"
     >
       <PageHero
         page="Layanan Kami"

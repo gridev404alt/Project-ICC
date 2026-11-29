@@ -14,6 +14,7 @@ export default function Home() {
     <AppLayout
       title="Home"
       description="Ekosistem digital untuk eksplorasi katalog kopi, layanan agronomi, outlet mitra, dan riset industri kopi Indonesia."
+      keywords="kopi indonesia, indonesia coffee center, icc, biji kopi nusantara, green beans indonesia, specialty coffee, roastery indonesia, ekosistem kopi"
     >
       {/* Hero Banner Section */}
       <section className="mx-auto max-w-7xl px-6 pt-4">

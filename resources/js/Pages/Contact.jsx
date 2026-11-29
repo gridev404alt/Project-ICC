@@ -12,6 +12,7 @@ export default function Contact() {
     <AppLayout
       title="Contact"
       description="Hubungi tim Indonesia Coffee Center untuk kemitraan, konsultasi, atau pertanyaan seputar layanan kami."
+      keywords="kontak icc, hubungi indonesia coffee center, kemitraan kopi, kerja sama roastery, kantor icc jakarta, call center icc"
     >
       <PageHero
         page="Contact"

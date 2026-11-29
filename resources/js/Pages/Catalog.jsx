@@ -11,6 +11,7 @@ export default function Catalog() {
     <AppLayout
       title="Catalog"
       description="Jelajahi katalog green beans kopi Indonesia lengkap dengan skor cupping dan profil proses."
+      keywords="katalog kopi, green beans kopi, arabika indonesia, robusta nusantara, skor cupping kopi, single origin indonesia, beli biji kopi mentah"
     >
       <PageHero
         page="Katalog Kopi"

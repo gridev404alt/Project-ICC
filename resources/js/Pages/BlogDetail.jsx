@@ -26,7 +26,11 @@ export default function BlogDetail({ slug }) {
   };
 
   return (
-    <AppLayout title={article.title} description={article.excerpt}>
+    <AppLayout
+      title={article.title}
+      description={article.excerpt}
+      keywords={`${article.title}, ${article.category || "kopi"}, artikel kopi icc, blog kopi indonesia`}
+    >
       {/* Navigasi Kembali */}
       <div className="mx-auto max-w-4xl px-6 pt-6">
         <Button

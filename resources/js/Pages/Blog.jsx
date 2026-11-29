@@ -14,6 +14,7 @@ export default function Blog() {
     <AppLayout
       title="Blog"
       description="Artikel dan jurnal seputar tren pasar kopi dunia, riset metode fermentasi, dan tips produktivitas bagi petani lokal."
+      keywords="blog kopi, artikel kopi indonesia, tren industri kopi, fermentasi kopi, tips petani kopi, riset kopi, berita specialty coffee"
     >
       <PageHero
         page="Blog dan Jurnal"
