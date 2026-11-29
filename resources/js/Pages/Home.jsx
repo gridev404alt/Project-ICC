@@ -123,7 +123,7 @@ export default function Home() {
       <section className="mx-auto max-w-7xl px-6 py-12">
         <div className="grid grid-cols-1 items-center gap-6 md:grid-cols-3">
           <p className="text-sm font-semibold tracking-wider text-foreground">ICC @2026</p>
-          <Separator />
+          <Separator className="h-px bg-foreground/50" />
           <p className="text-sm leading-relaxed text-foreground/80">
             Perjalanan panjang kami untuk senantiasa berbakti bagi negeri, memberikan kontribusi
             terbaik di setiap kepingan kopi yang Anda terima hari ini.
