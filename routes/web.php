@@ -22,6 +22,11 @@ Route::middleware(['web'])->group(function () {
     Route::get('/blog', function () {
         return Inertia::render('Pages/Blog');
     });
+    Route::get('/blog/{slug}', function ($slug) {
+        return Inertia::render('Pages/BlogDetail', [
+            'slug' => $slug,
+        ]);
+    });
     Route::get('/contact', function () {
         return Inertia::render('Pages/Contact');
     });

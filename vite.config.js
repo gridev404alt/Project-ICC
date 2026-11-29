@@ -16,6 +16,7 @@ export default defineConfig({
   resolve: {
     alias: {
       "@Components": path.resolve(import.meta.dirname, "./resources/js/Components"),
+      "@Constants": path.resolve(import.meta.dirname, "./resources/js/Constants"),
       "@Layouts": path.resolve(import.meta.dirname, "./resources/js/Layouts"),
       "@Lib": path.resolve(import.meta.dirname, "./resources/js/Lib"),
       "@": path.resolve(import.meta.dirname, "./resources/js/Pages"),
