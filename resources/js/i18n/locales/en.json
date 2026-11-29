@@ -81,6 +81,38 @@
       "page": "About ICC",
       "title": "Digital gateway for archipelago coffee commodities",
       "description": "Indonesia Coffee Center is here as a bridge between farmers, roasteries, outlets, and coffee lovers all over Indonesia."
+    },
+    "visi_lable": "Vision",
+    "visi_name": "To become the number one integrated coffee ecosystem in Southeast Asia, raising the image of Indonesian coffee on the world stage.",
+    "misi": {
+      "lable": "Mission",
+      "01": "Curating an international-standard green beans catalog.",
+      "02": "Empowering farmers with modern agronomy technology.",
+      "03": "Building a network of partner outlets and roasteries all over Indonesia.",
+      "04": "Publishing research and educational articles about the coffee industry."
+    },
+    "value_lable": "The values we hold",
+    "value1": {
+      "title": "Sustainability",
+      "desc": "Supporting sustainable and eco-friendly coffee farming practices."
+    },
+    "value2": {
+      "title": "Global Reach",
+      "desc": "Connecting Indonesian coffee with the world market through a digital ecosystem."
+    },
+    "value3": {
+      "title": "Farmer Empowerment",
+      "desc": "Giving access, education, and fair prices to Indonesian coffee farmers."
+    },
+    "value4": {
+      "title": "Best Quality",
+      "desc": "Curating catalogs with international cupping standards in every piece."
+    },
+    "static": {
+      "year": "Ton of Green Beans/Year",
+      "mitra": "Partner Outlets and Roastery",
+      "farm": "Supported Farmers",
+      "province": "Producing Provinces"
     }
   },
 

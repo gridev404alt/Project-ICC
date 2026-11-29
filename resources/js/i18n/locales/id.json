@@ -81,6 +81,38 @@
       "page": "Tentang ICC",
       "title": "Gerbang digital komoditas kopi nusantara",
       "description": "Indonesia Coffee Center hadir sebagai jembatan antara petani, roastery, outlet, dan penikmat kopi di seluruh Indonesia."
+    },
+    "visi_lable": "Visi",
+    "visi_name": "Menjadi ekosistem kopi terintegrasi nomor satu di Asia Tenggara, mengangkat citra kopi Indonesia ke panggung dunia.",
+    "misi": {
+      "lable": "Misi",
+      "01": "Mengkurasi katalog green beans berstandar internasional.",
+      "02": "Memberdayakan petani dengan teknologi agronomi modern.",
+      "03": "Membangun jaringan outlet dan roastery mitra di seluruh Indonesia.",
+      "04": "Menerbitkan riset dan artikel edukatif seputar industri kopi."
+    },
+    "value_lable": "Nilai yang kami pegang",
+    "value1": {
+      "title": "Keberlanjutan",
+      "desc": "Mendukung praktik pertanian kopi yang berkelanjutan dan ramah lingkungan."
+    },
+    "value2": {
+      "title": "Jangkauan Global",
+      "desc": "Menghubungkan kopi nusantara dengan pasar dunia melalui ekosistem digital."
+    },
+    "value3": {
+      "title": "Pemberdayaan Petani",
+      "desc": "Memberi akses, edukasi, dan harga yang adil bagi petani kopi Indonesia."
+    },
+    "value4": {
+      "title": "Kualitas Terbaik",
+      "desc": "Kurasi katalog dengan standar cupping internasional di setiap kepingannya."
+    },
+    "static": {
+      "year": "Ton Green Beans/Tahun",
+      "mitra": "Outlet dan Roastery Mitra",
+      "farm": "Petani Binaan",
+      "province": "Provinsi Penghasil"
     }
   },
 

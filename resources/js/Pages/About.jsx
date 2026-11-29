@@ -1,11 +1,13 @@
 import AppLayout from "@Layouts/AppLayout";
 import PageHero from "@Components/Shared/PageHero";
-import { Missions, Values } from "@Constants/index";
+import { getMissions, getValues } from "@Constants/index";
 import { Card, CardContent, CardDescription, CardTitle } from "@Components/ui/card";
 import { useTranslation } from "../i18n";
 
 export default function About() {
   const { t } = useTranslation("About");
+  const missions = getMissions(t);
+  const values = getValues(t);
 
   return (
     <AppLayout
@@ -25,22 +27,21 @@ export default function About() {
           {/* Card Visi */}
           <Card className="rounded-3xl border-0 bg-primary p-8 text-primary-foreground shadow-md ring-0 md:p-10">
             <CardTitle className="text-xs font-semibold uppercase tracking-[0.3em] opacity-85">
-              Visi
+              {t("visi_lable")}
             </CardTitle>
             <CardDescription className="mt-4 text-2xl font-semibold leading-snug text-primary-foreground">
-              Menjadi ekosistem kopi terintegrasi nomor satu di Asia Tenggara, mengangkat citra kopi
-              Indonesia ke panggung dunia.
+              {t("visi_name")}
             </CardDescription>
           </Card>
 
           {/* Card Misi dengan Bulletin List */}
           <Card className="rounded-3xl border border-border bg-card p-8 shadow-xs ring-0 md:p-10">
             <CardTitle className="text-xs font-semibold uppercase tracking-[0.3em] text-primary">
-              Misi
+              {t("misi.lable")}
             </CardTitle>
             <CardContent className="mt-4 p-0">
               <ul className="space-y-3.5 text-sm leading-relaxed text-card-foreground/85">
-                {Missions.map((mission) => (
+                {missions.map((mission) => (
                   <li key={mission} className="flex items-start gap-3">
                     <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
                     <span>{mission}</span>
@@ -54,9 +55,9 @@ export default function About() {
 
       {/* Nilai yang Dipegang */}
       <section className="mx-auto max-w-7xl px-6 py-12">
-        <h2 className="text-2xl font-semibold text-foreground">Nilai yang kami pegang</h2>
+        <h2 className="text-2xl font-semibold text-foreground">{t("value_lable")}</h2>
         <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {Values.map((value) => (
+          {values.map((value) => (
             <Card
               key={value.title}
               className="group rounded-3xl border border-border bg-card p-6 shadow-xs ring-0 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-lg"
@@ -82,10 +83,10 @@ export default function About() {
         <Card className="rounded-3xl border-0 bg-secondary p-8 text-secondary-foreground shadow-lg ring-0 md:p-10">
           <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
             {[
-              ["824", "Ton green beans/tahun"],
-              ["42", "Outlet dan roastery mitra"],
-              ["120+", "Petani binaan"],
-              ["8", "Provinsi penghasil"],
+              ["824", t("static.year")],
+              ["42", t("static.mitra")],
+              ["120+", t("static.farm")],
+              ["8", t("static.province")],
             ].map(([value, label]) => (
               <div key={label}>
                 <p className="text-4xl font-bold tracking-tight text-primary lg:text-5xl">

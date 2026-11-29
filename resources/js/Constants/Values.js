@@ -1,24 +1,24 @@
 import { Globe2, Leaf, Target, Users } from "lucide-react";
 
-export const Values = [
+export const getValues = (t) => [
   {
     icon: Leaf,
-    title: "Keberlanjutan",
-    desc: "Mendukung praktik pertanian kopi yang berkelanjutan dan ramah lingkungan.",
+    title: t("value1.title"),
+    desc: t("value1.desc"),
   },
   {
     icon: Globe2,
-    title: "Jangkauan Global",
-    desc: "Menghubungkan kopi nusantara dengan pasar dunia melalui ekosistem digital.",
+    title: t("value2.title"),
+    desc: t("value2.desc"),
   },
   {
     icon: Users,
-    title: "Pemberdayaan Petani",
-    desc: "Memberi akses, edukasi, dan harga yang adil bagi petani kopi Indonesia.",
+    title: t("value3.title"),
+    desc: t("value3.desc"),
   },
   {
     icon: Target,
-    title: "Kualitas Terbaik",
-    desc: "Kurasi katalog dengan standar cupping internasional di setiap kepingannya.",
+    title: t("value4.title"),
+    desc: t("value4.desc"),
   },
 ];
