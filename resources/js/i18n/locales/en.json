@@ -29,6 +29,45 @@
       "title": "Home",
       "description": "A digital ecosystem for exploring coffee catalogs, agronomy services, partner outlets, and Indonesian coffee industry research.",
       "keywords": "Indonesian coffee, Indonesia Coffee Center, ICC, Nusantara coffee beans, green beans Indonesia, specialty coffee, Indonesian roastery, coffee ecosystem"
+    },
+    "hero": {
+      "title1": "Connecting Nusantara Coffee",
+      "title2": "With One Touch",
+      "description": "Welcome to the Indonesia Coffee Center (ICC). A digital ecosystem for exploring curated coffee catalogs, agronomy services, partner outlet networks, and top-tier coffee industry research from upstream to downstream.",
+      "cta": "Explore Coffee Catalog",
+      "badge1": "Global Digital Coffee Hub",
+      "badge2": "Integrated Coffee Ecosystem",
+      "link1": "Services",
+      "link2": "Our Shop",
+      "link3": "Contact Us"
+    },
+    "intro": "Our long journey to always serve the nation, giving the best contribution in every cup of coffee you receive today.",
+    "card": {
+      "volume": "Recorded Volume of",
+      "name": "Green Beans Catalog",
+      "year": "Ton/Year",
+      "outlet": "Outlet and Roastery",
+      "mitra": "All Partners",
+      "count": "Location Points",
+      "link1": {
+        "shop": "Our Store",
+        "service": "And Services"
+      },
+      "link2": {
+        "img": "Coffee Catalog",
+        "all": "All",
+        "catalogue": "Our Catalogs",
+        "description": "Exploring various types of Indonesian coffee complete with cupping scores, process profiles, and land elevation."
+      },
+      "link3": {
+        "img": "Articles and Journals",
+        "article": "Today's",
+        "journal": "Articles and Journals",
+        "description": "Regular publication of educational articles about global coffee market trends, the latest fermentation research, and productivity tips for local farmers."
+      }
+    },
+    "mitra": {
+      "label": "All partners in our services"
     }
   },
 
@@ -52,7 +91,7 @@
       "keywords": "coffee outlet, coffee shop, ICC partner, outlet location, Indonesian coffee, green beans, specialty coffee"
     },
     "hero": {
-      "page": "Outlet",
+      "page": "Our Outlet",
       "title": "42 partner outlets and roasteries across Indonesia",
       "description": "Visit ICC outlets and our roastery partners in the nearest city with Indonesian Coffee Center quality standards."
     }

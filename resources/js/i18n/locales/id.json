@@ -29,6 +29,45 @@
       "title": "Beranda",
       "description": "Ekosistem digital untuk eksplorasi katalog kopi, layanan agronomi, outlet mitra, dan riset industri kopi Indonesia.",
       "keywords": "kopi indonesia, indonesia coffee center, icc, biji kopi nusantara, green beans indonesia, specialty coffee, roastery indonesia, ekosistem kopi"
+    },
+    "hero": {
+      "title1": "Menghubungkan Rasa Kopi Nusantara",
+      "title2": "Dengan Satu Genggaman",
+      "description": "Selamat datang di Indonesia Coffee Center (ICC). Ekosistem digital untuk mengeksplorasi katalog kopi pilihan, layanan agronomi, sebaran outlet mitra, serta riset industri kopi terbaik dari hulu ke hilir.",
+      "cta": "Jelajahi Katalog Kopi",
+      "badge1": "Hub Kopi Digital Global",
+      "badge2": "Yang Terintegrasi",
+      "link1": "Layanan",
+      "link2": "Toko Kami",
+      "link3": "Hubungi Kami"
+    },
+    "intro": "Perjalanan panjang kami untuk senantiasa berbakti bagi negeri, memberikan kontribusi terbaik di setiap kepingan kopi yang Anda terima hari ini.",
+    "card": {
+      "volume": "Volume Katalog",
+      "name": "Green Beans Terdata",
+      "year": "Ton/Tahun",
+      "outlet": "Outlet dan Roastery",
+      "mitra": "Semua Mitra",
+      "count": "Titik Lokasi",
+      "link1": {
+        "shop": "Toko Dan",
+        "service": "Layanan Kami"
+      },
+      "link2": {
+        "img": "Katalog Kopi",
+        "all": "Semua",
+        "catalogue": "Katalog Kami",
+        "description": "Eksplorasi beragam jenis kopi Indonesia lengkap dengan skor cupping, profil proses, dan elevasi lahan."
+      },
+      "link3": {
+        "img": "Artikel dan Jurnal",
+        "article": "Artikel dan",
+        "journal": "Jurnal Hari Ini",
+        "description": "Publikasi artikel edukatif reguler seputar tren pasar kopi dunia, riset fermentasi terbaru, hingga tips produktivitas petani lokal."
+      }
+    },
+    "mitra": {
+      "label": "Semua mitra dalam pelayanan kami"
     }
   },
 
@@ -52,7 +91,7 @@
       "keywords": "outlet kopi, toko kopi, mitra icc, lokasi outlet, kopi indonesia, green beans, specialty coffee"
     },
     "hero": {
-      "page": "Toko",
+      "page": "Gerai Kami",
       "title": "42 outlet dan roastery mitra di seluruh Indonesia",
       "description": "Kunjungi outlet ICC dan mitra roastery kami di kota terdekat dengan standar kualitas Indonesia Coffee Center."
     }
