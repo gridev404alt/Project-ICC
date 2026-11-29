@@ -2,18 +2,21 @@ import AppLayout from "@Layouts/AppLayout";
 import PageHero from "@Components/Shared/PageHero";
 import { Missions, Values } from "@Constants/index";
 import { Card, CardContent, CardDescription, CardTitle } from "@Components/ui/card";
+import { useTranslation } from "../i18n";
 
 export default function About() {
+  const { t } = useTranslation("About");
+
   return (
     <AppLayout
-      title="About"
-      description="Mengenal Indonesia Coffee Center: visi, misi, dan komitmen menghubungkan ekosistem kopi nusantara dari hulu ke hilir."
-      keywords="tentang icc, profil indonesia coffee center, visi misi icc, sejarah kopi indonesia, agrikultur kopi nusantara, industri kopi indonesia"
+      title={t("meta.title")}
+      description={t("meta.description")}
+      keywords={t("meta.keywords")}
     >
       <PageHero
-        page="About ICC"
-        title="Gerbang digital komoditas kopi nusantara"
-        description="Indonesia Coffee Center hadir sebagai jembatan antara petani, roastery, outlet, dan penikmat kopi di seluruh Indonesia."
+        page={t("hero.page")}
+        title={t("hero.title")}
+        description={t("hero.description")}
       />
 
       {/* Visi & Misi Section */}

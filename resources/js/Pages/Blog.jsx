@@ -6,20 +6,22 @@ import { Card, CardDescription, CardTitle } from "@Components/ui/card";
 import { Badge } from "@Components/ui/badge";
 import { Separator } from "@Components/ui/separator";
 import { Articles } from "@Constants/Articles";
+import { useTranslation } from "../i18n";
 
 export default function Blog() {
   const [feature, ...rest] = Articles;
+  const { t } = useTranslation("Blog");
 
   return (
     <AppLayout
-      title="Blog"
-      description="Artikel dan jurnal seputar tren pasar kopi dunia, riset metode fermentasi, dan tips produktivitas bagi petani lokal."
-      keywords="blog kopi, artikel kopi indonesia, tren industri kopi, fermentasi kopi, tips petani kopi, riset kopi, berita specialty coffee"
+      title={t("meta.title")}
+      description={t("meta.description")}
+      keywords={t("meta.keywords")}
     >
       <PageHero
-        page="Blog dan Jurnal"
-        title="Artikel dan jurnal hari ini"
-        description="Publikasi reguler seputar tren pasar kopi dunia, riset metode fermentasi terbaru, hingga tips produktivitas bagi petani lokal."
+        page={t("hero.page")}
+        title={t("hero.title")}
+        description={t("hero.description")}
       />
 
       <section className="mx-auto max-w-7xl px-6 py-12">

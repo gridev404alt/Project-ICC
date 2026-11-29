@@ -4,18 +4,21 @@ import PageHero from "@Components/Shared/PageHero";
 import { Card, CardDescription, CardTitle } from "@Components/ui/card";
 import { Button } from "@Components/ui/button";
 import { services } from "@Constants/Services";
+import { useTranslation } from "../i18n";
 
 export default function Service() {
+  const { t } = useTranslation("Services");
+
   return (
     <AppLayout
-      title="Service"
-      description="Layanan ICC meliputi agronomi, quality control, logistik, edukasi, dan kemitraan roastery."
-      keywords="layanan kopi icc, agronomi kopi, quality control cupping, logistik kopi, pelatihan barista roastery, sertifikasi kopi, konsultasi kopi"
+      title={t("meta.title")}
+      description={t("meta.description")}
+      keywords={t("meta.keywords")}
     >
       <PageHero
-        page="Layanan Kami"
-        title="Solusi Terintegrasi Industri Kopi"
-        description="Indonesia Coffee Center menyediakan layanan terintegrasi mulai dari hulu hingga hilir untuk petani, roastery, dan outlet."
+        page={t("hero.page")}
+        title={t("hero.title")}
+        description={t("hero.description")}
       />
 
       {/* Grid Services Section */}

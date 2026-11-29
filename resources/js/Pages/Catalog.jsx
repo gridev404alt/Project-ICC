@@ -5,19 +5,23 @@ import { Card, CardContent, CardDescription, CardTitle } from "@Components/ui/ca
 import { Badge } from "@Components/ui/badge";
 import { Separator } from "@Components/ui/separator";
 import { Beans } from "@Constants/Beans";
+import { useTranslation } from "../i18n";
 
 export default function Catalog() {
+  const { t } = useTranslation("Catalog");
+
   return (
     <AppLayout
-      title="Catalog"
-      description="Jelajahi katalog green beans kopi Indonesia lengkap dengan skor cupping dan profil proses."
-      keywords="katalog kopi, green beans kopi, arabika indonesia, robusta nusantara, skor cupping kopi, single origin indonesia, beli biji kopi mentah"
+      title={t("meta.title")}
+      description={t("meta.description")}
+      keywords={t("meta.keywords")}
     >
       <PageHero
-        page="Katalog Kopi"
-        title="Eksplorasi green beans nusantara"
-        description="Dari Gayo hingga Bajawa, setiap kopi dalam katalog ICC dikurasi dengan standar cupping internasional."
+        page={t("hero.page")}
+        title={t("hero.title")}
+        description={t("hero.description")}
       />
+    
       <section className="mx-auto max-w-7xl px-6 py-12">
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {Beans.map((bean) => (

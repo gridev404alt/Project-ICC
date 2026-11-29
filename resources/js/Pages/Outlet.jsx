@@ -4,19 +4,23 @@ import PageHero from "@Components/Shared/PageHero";
 import { Separator } from "@Components/ui/separator";
 import { Card, CardDescription, CardTitle } from "@Components/ui/card";
 import { Outlets } from "@Constants/Outlets";
+import { useTranslation } from "../i18n";
 
 export default function Outlet() {
+  const { t } = useTranslation("Outlet");
+
   return (
     <AppLayout
-      title="Outlet"
-      description="Temukan outlet dan roastery mitra Indonesia Coffee Center di berbagai kota di Indonesia."
-      keywords="outlet kopi icc, roastery mitra, kedai kopi mitra, lokasi outlet icc, jaringan coffee shop indonesia, coffee roaster jakarta"
+      title={t("meta.title")}
+      description={t("meta.description")}
+      keywords={t("meta.keywords")}
     >
       <PageHero
-        page="Outlet Kami"
-        title="42 outlet dan roastery mitra di seluruh Indonesia"
-        description="Kunjungi outlet ICC dan mitra roastery kami di kota terdekat dengan standar kualitas Indonesia Coffee Center."
+        page={t("hero.page")}
+        title={t("hero.title")}
+        description={t("hero.description")}
       />
+
       <section className="mx-auto max-w-7xl px-6 py-12">
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {Outlets.map((outlet) => (

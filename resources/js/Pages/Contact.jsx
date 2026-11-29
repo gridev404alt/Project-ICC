@@ -6,18 +6,21 @@ import { Label } from "@Components/ui/label";
 import { Textarea } from "@Components/ui/textarea";
 import { Input } from "@Components/ui/input";
 import { Button } from "@Components/ui/button";
+import { useTranslation } from "../i18n";
 
 export default function Contact() {
+  const { t } = useTranslation("Contact");
+
   return (
     <AppLayout
-      title="Contact"
-      description="Hubungi tim Indonesia Coffee Center untuk kemitraan, konsultasi, atau pertanyaan seputar layanan kami."
-      keywords="kontak icc, hubungi indonesia coffee center, kemitraan kopi, kerja sama roastery, kantor icc jakarta, call center icc"
+      title={t("meta.title")}
+      description={t("meta.description")}
+      keywords={t("meta.keywords")}
     >
       <PageHero
-        page="Contact"
-        title="Mari bicara tentang kopi"
-        description="Punya pertanyaan tentang katalog, kemitraan, atau layanan kami? Tim Indonesia Coffee Center siap merespons dalam 1x24 jam."
+        page={t("hero.page")}
+        title={t("hero.title")}
+        description={t("hero.description")}
       />
 
       <section className="mx-auto max-w-7xl px-6 py-12">

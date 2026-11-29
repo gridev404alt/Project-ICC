@@ -8,13 +8,16 @@ import { Separator } from "@Components/ui/separator";
 import { Card } from "@Components/ui/card";
 import { Button } from "@Components/ui/button";
 import { Partners } from "@Constants/Partners";
+import { useTranslation } from "../i18n";
 
 export default function Home() {
+  const { t } = useTranslation("Home");
+
   return (
     <AppLayout
-      title="Home"
-      description="Ekosistem digital untuk eksplorasi katalog kopi, layanan agronomi, outlet mitra, dan riset industri kopi Indonesia."
-      keywords="kopi indonesia, indonesia coffee center, icc, biji kopi nusantara, green beans indonesia, specialty coffee, roastery indonesia, ekosistem kopi"
+      title={t("meta.title")}
+      description={t("meta.description")}
+      keywords={t("meta.keywords")}
     >
       {/* Hero Banner Section */}
       <section className="mx-auto max-w-7xl px-6 pt-4">

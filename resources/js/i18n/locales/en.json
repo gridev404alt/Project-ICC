@@ -84,9 +84,9 @@
     }
   },
 
-  "Service": {
+  "Services": {
     "meta": {
-      "title": "Service",
+      "title": "Services",
       "description": "Integrated services from agronomy, education, to business facilitation to support the growth of Indonesia's coffee ecosystem.",
       "keywords": "coffee services, agricultural services, coffee education, roasting training, coffee cupping, coffee consulting, coffee certification, ICC partners"
     },
