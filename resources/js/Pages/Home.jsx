@@ -173,7 +173,7 @@ export default function Home() {
                 <br />
                 Pelayanan Kami
               </h3>
-              <div className="rounded-full bg-primary p-3 shadow-sm transition-transform duration-300 group-hover:scale-110 group-hover:rotate-12">
+              <div className="rounded-full bg-primary p-3 shadow-sm transition-transform duration-300 group-hover:scale-110">
                 <BadgeCheck className="h-7 w-7 text-secondary" strokeWidth={2.5} />
               </div>
             </Link>

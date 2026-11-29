@@ -51,7 +51,7 @@ export default function Blog() {
       description="Artikel dan jurnal seputar tren pasar kopi dunia, riset metode fermentasi, dan tips produktivitas bagi petani lokal."
     >
       <PageHero
-        eyebrow="Blog dan Jurnal"
+        page="Blog dan Jurnal"
         title="Artikel dan jurnal hari ini"
         description="Publikasi reguler seputar tren pasar kopi dunia, riset metode fermentasi terbaru, hingga tips produktivitas bagi petani lokal."
       />
