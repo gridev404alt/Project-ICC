@@ -33,7 +33,7 @@ export default function SiteFooter() {
       </div>
       <Separator className="mt-10" />
       <p className="mt-5 text-center text-xs text-muted-foreground">
-        {t("footer.copyright")}
+        @2026 Indonesia Coffee Center (ICC)
       </p>
     </footer>
   );
