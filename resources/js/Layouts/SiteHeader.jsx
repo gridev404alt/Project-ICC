@@ -113,7 +113,7 @@ export default function SiteHeader() {
                         "rounded-xl px-4 py-2.5 text-sm font-medium transition-colors",
                         isActive
                           ? "bg-primary/10 font-semibold text-primary"
-                          : "text-foreground/80 hover:bg-muted hover:text-foreground"
+                          : "text-foreground/80 hover:bg-muted hover:text-foreground",
                       )}
                     >
                       {item.label}

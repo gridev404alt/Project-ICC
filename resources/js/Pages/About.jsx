@@ -114,7 +114,9 @@ export default function About() {
               ["8", "Provinsi penghasil"],
             ].map(([value, label]) => (
               <div key={label}>
-                <p className="text-4xl font-bold tracking-tight text-primary lg:text-5xl">{value}</p>
+                <p className="text-4xl font-bold tracking-tight text-primary lg:text-5xl">
+                  {value}
+                </p>
                 <p className="mt-2 text-sm opacity-80">{label}</p>
               </div>
             ))}

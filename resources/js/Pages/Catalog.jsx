@@ -78,10 +78,17 @@ export default function Catalog() {
               <div className="bg-secondary p-6 text-secondary-foreground">
                 <div className="flex items-start justify-between gap-3">
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-widest text-primary">{bean.origin}</p>
-                    <CardTitle className="mt-1 text-2xl font-semibold text-secondary-foreground">{bean.name}</CardTitle>
+                    <p className="text-xs font-semibold uppercase tracking-widest text-primary">
+                      {bean.origin}
+                    </p>
+                    <CardTitle className="mt-1 text-2xl font-semibold text-secondary-foreground">
+                      {bean.name}
+                    </CardTitle>
                   </div>
-                  <Badge variant="default" className="flex items-center gap-1 rounded-full px-3 py-1 text-sm font-semibold shadow-xs">
+                  <Badge
+                    variant="default"
+                    className="flex items-center gap-1 rounded-full px-3 py-1 text-sm font-semibold shadow-xs"
+                  >
                     <Star className="h-3.5 w-3.5 fill-current" />
                     <span>{bean.score}</span>
                   </Badge>

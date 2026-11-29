@@ -24,9 +24,7 @@ export default function Blog() {
       <section className="mx-auto max-w-7xl px-6 py-12">
         <article className="grid items-stretch gap-0 overflow-hidden rounded-3xl border border-border md:grid-cols-2">
           <div className="bg-primary p-10 text-primary-foreground">
-            <Badge
-              className="rounded-full border-0 bg-secondary px-3 py-1 text-xs font-semibold uppercase tracking-widest text-secondary-foreground shadow-xs"
-            >
+            <Badge className="rounded-full border-0 bg-secondary px-3 py-1 text-xs font-semibold uppercase tracking-widest text-secondary-foreground shadow-xs">
               Featured - {feature.tag}
             </Badge>
 

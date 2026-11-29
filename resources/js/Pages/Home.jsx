@@ -202,8 +202,8 @@ export default function Home() {
                     Katalog Kami
                   </h3>
                   <p className="mt-3 text-sm leading-relaxed text-white/85">
-                    Eksplorasi beragam jenis kopi Indonesia lengkap dengan skor cupping, profil proses,
-                    dan elevasi lahan.
+                    Eksplorasi beragam jenis kopi Indonesia lengkap dengan skor cupping, profil
+                    proses, dan elevasi lahan.
                   </p>
                 </div>
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/20 backdrop-blur-md transition-all duration-300 group-hover:bg-primary group-hover:text-primary-foreground group-hover:translate-x-1">
@@ -236,8 +236,8 @@ export default function Home() {
                     Jurnal Hari Ini
                   </h3>
                   <p className="mt-3 text-sm leading-relaxed text-white/85">
-                    Publikasi artikel edukatif reguler seputar tren pasar kopi dunia, riset fermentasi
-                    terbaru, hingga tips produktivitas petani lokal.
+                    Publikasi artikel edukatif reguler seputar tren pasar kopi dunia, riset
+                    fermentasi terbaru, hingga tips produktivitas petani lokal.
                   </p>
                 </div>
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/20 backdrop-blur-md transition-all duration-300 group-hover:bg-primary group-hover:text-primary-foreground group-hover:translate-x-1">

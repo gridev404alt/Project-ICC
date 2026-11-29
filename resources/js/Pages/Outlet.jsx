@@ -69,14 +69,20 @@ export default function Outlet() {
             >
               <div className="flex items-start justify-between">
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-widest text-primary">{outlet.city}</p>
-                  <CardTitle className="mt-1 text-lg font-semibold text-card-foreground">{outlet.name}</CardTitle>
+                  <p className="text-xs font-semibold uppercase tracking-widest text-primary">
+                    {outlet.city}
+                  </p>
+                  <CardTitle className="mt-1 text-lg font-semibold text-card-foreground">
+                    {outlet.name}
+                  </CardTitle>
                 </div>
                 <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-2xl bg-primary/10 text-primary transition-transform duration-300 group-hover:scale-110">
                   <MapPin className="h-4 w-4" />
                 </div>
               </div>
-              <CardDescription className="text-sm leading-relaxed text-muted-foreground">{outlet.address}</CardDescription>
+              <CardDescription className="text-sm leading-relaxed text-muted-foreground">
+                {outlet.address}
+              </CardDescription>
               <Separator />
               <div className="mt-auto space-y-2 text-sm text-foreground/80">
                 <p className="flex items-center gap-2">
