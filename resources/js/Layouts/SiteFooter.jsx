@@ -1,7 +1,10 @@
+import { Separator } from "@Components/ui/separator";
+
 export default function SiteFooter() {
   return (
-    <footer className="mx-auto mt-16 max-w-7xl px-6 pb-10">
-      <div className="grid grid-cols-1 gap-10 border-t border-border pt-10 md:grid-cols-3">
+    <footer className="mx-auto mt-16 max-w-7xl px-6 pb-5">
+      <Separator />
+      <div className="grid grid-cols-1 gap-10 border-border pt-10 md:grid-cols-3">
         <div className="flex flex-col items-start text-left">
           <h4 className="text-base font-semibold text-foreground">Indonesia Coffee Center</h4>
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">
@@ -26,7 +29,8 @@ export default function SiteFooter() {
           </div>
         </div>
       </div>
-      <p className="mt-10 text-center text-xs text-muted-foreground">
+      <Separator className="mt-10" />
+      <p className="mt-5 text-center text-xs text-muted-foreground">
         @2026 Indonesia Coffee Center (ICC)
       </p>
     </footer>

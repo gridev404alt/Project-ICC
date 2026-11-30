@@ -1,6 +1,6 @@
-import PageMeta from "../Components/Layouts/PageMeta";
-import SiteFooter from "../Components/Layouts/SiteFooter";
-import SiteHeader from "../Components/Layouts/SiteHeader";
+import PageMeta from "@Components/Shared/PageMeta";
+import SiteFooter from "./SiteFooter";
+import SiteHeader from "./SiteHeader";
 
 export default function AppLayout({ title, description, children }) {
   return (
