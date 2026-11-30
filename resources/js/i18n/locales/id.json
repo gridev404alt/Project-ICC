@@ -152,7 +152,8 @@
       "page": "Informasi Berita",
       "title": "Artikel dan Jurnal hari ini",
       "description": "Publikasi reguler seputar tren pasar kopi dunia, riset metode fermentasi terbaru, hingga tips produktivitas bagi petani lokal."
-    }
+    },
+    "link_read": "Baca Artikel"
   },
 
   "Services": {
@@ -207,6 +208,31 @@
       "page": "Hubungi Kami",
       "title": "Mari berbicara tentang kopi",
       "description": "Punya pertanyaan tentang katalog, kemitraan, atau layanan kami? Tim Indonesia Coffee Center siap merespons dalam 1x24 jam."
+    },
+    "card": {
+      "info": "Informasi Kontak",
+      "desc": "Tim kami tersedia Senin sampai Jumat, pukul 09.00 sampai 18.00 WIB.",
+      "addr": {
+        "line1": "Gedung Pusat Agrikultur Modern, Lantai 1 dan 2",
+        "line2": "Jl. Kopi Nusantara No. 10, Jakarta"
+      },
+      "form": {
+        "send_message": "Kirim Pesan",
+        "desc_message": "Isi formulir di bawah dan tim kami akan menghubungi Anda kembali.",
+        "name": "Nama Lengkap",
+        "name_placeholder": "Contoh: Rizky Chandra",
+        "email": "Email",
+        "email_placeholder": "Contoh: chandra123@gmail.com",
+        "company": "Perusahaan",
+        "company_placeholder": "Contoh:  PT. Digital Teknologi",
+        "topic": "Topik",
+        "topic_placeholder": "Contoh: Kemitraan, Informasi, atau Lainnya",
+        "message": "Isi Pesan",
+        "message_placeholder": "Ceritakan kebutuhan apa yang ingin Anda sampaikan kepada ICC...",
+        "loading": "Mengirim Pesan...",
+        "success": "Pesan berhasil dikirim!",
+        "error": "Gagal mengirim pesan. Silahkan coba lagi."
+      }
     }
   }
 }

@@ -152,7 +152,8 @@
       "page": "News Information",
       "title": "Today's Articles and Journals",
       "description": "Regular publications about global coffee market trends, the latest fermentation method research, and productivity tips for local farmers."
-    }
+    },
+    "link_read": "Read Article"
   },
 
   "Services": {
@@ -207,6 +208,31 @@
       "page": "Contact Us",
       "title": "Let's talk about coffee",
       "description": "Have questions about our catalog, partnerships, or services? The Indonesia Coffee Center team is ready to respond within 24 hours."
+    },
+    "card": {
+      "info": "Contact Information",
+      "desc": "Our team is available Monday to Friday, from 09.00 to 18.00 WIB.",
+      "addr": {
+        "line1": "Modern Agriculture Center Building, 1st and 2nd Floor",
+        "line2": "10 Nusantara Coffee Street, Jakarta"
+      },
+      "form": {
+        "send_message": "Send Message",
+        "desc_message": "Fill out the form below and our team will get back to you.",
+        "name": "Full Name",
+        "name_placeholder": "e.g: Rizky Chandra",
+        "email": "Email",
+        "email_placeholder": "e.g: chandra123@gmail.com",
+        "company": "Company",
+        "company_placeholder": "e.g:  PT. Digital Technology",
+        "topic": "Topic",
+        "topic_placeholder": "e.g: Partnership, Information, or Others",
+        "message": "Message Content",
+        "message_placeholder": "Tell me what needs you want to convey to the ICC...",
+        "loading": "Sending Message...",
+        "success": "Send messages successfuly!",
+        "error": "Failed to send message. Please try again."
+      }
     }
   }
 }

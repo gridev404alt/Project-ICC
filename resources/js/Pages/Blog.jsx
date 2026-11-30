@@ -48,7 +48,7 @@ export default function Blog() {
               href={`/blog/${feature.slug}`}
               className="group inline-flex items-center gap-2 rounded-full border border-primary px-6 py-3 text-sm font-medium text-primary transition hover:bg-primary hover:text-primary-foreground"
             >
-              <span>Baca artikel</span>
+              <span>{t("link_read")}</span>
               <ArrowRight className="h-4 w-4 transition-transform duration-300 ease-out group-hover:translate-x-1" />
             </Link>
           </div>
