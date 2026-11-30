@@ -165,6 +165,35 @@
       "page": "Layanan Kami",
       "title": "Solusi terintegrasi industri kopi",
       "description": "Indonesia Coffee Center menyediakan layanan terintegrasi mulai dari hulu hingga hilir untuk petani, roastery, dan outlet."
+    },
+    "service1": {
+      "title": "Layanan Agronomi",
+      "desc": "Konsultasi budidaya, pemilihan varietas, dan pendampingan teknis bagi petani kopi."
+    },
+    "service2": {
+      "title": "Kontrol Kualitas Cupping",
+      "desc": "Penilaian SCA, lab QC, dan sertifikasi mutu green beans sebelum masuk katalog."
+    },
+    "service3": {
+      "title": "Logistik dan Distribusi",
+      "desc": "Jaringan distribusi terintegrasi dari kebun ke roastery mitra di seluruh Indonesia."
+    },
+    "service4": {
+      "title": "Edukasi dan Riset",
+      "desc": "Publikasi jurnal, workshop barista, dan kelas Q grader bersertifikasi."
+    },
+    "service5": {
+      "title": "Kemitraan Roastery",
+      "desc": "Kemitraan supply green beans premium untuk roastery dengan harga transparan."
+    },
+    "service6": {
+      "title": "Sertifikasi Mitra",
+      "desc": "Program sertifikasi outlet dan roastery ICC untuk menjaga standar pelayanan."
+    },
+    "cta": {
+      "title": "Tertarik menjadi mitra ICC?",
+      "desc": "Tim kami siap membantu merancang skema kemitraan yang sesuai kebutuhan bisnis Anda.",
+      "button": "Hubungi Tim Kami"
     }
   },
 

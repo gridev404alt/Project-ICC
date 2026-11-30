@@ -1,5 +1,38 @@
 import { BadgeCheck, BookOpen, Coffee, FlaskConical, Sprout, Truck } from "lucide-react";
 
+export const getServices = (t) => [
+  {
+    icon: Sprout,
+    title: t("service1.title"),
+    desc: t("service1.desc"),
+  },
+  {
+    icon: FlaskConical,
+    title: t("service2.title"),
+    desc: t("service2.desc"),
+  },
+  {
+    icon: Truck,
+    title: t("service3.title"),
+    desc: t("service3.desc"),
+  },
+  {
+    icon: BookOpen,
+    title: t("service4.title"),
+    desc: t("service4.desc"),
+  },
+  {
+    icon: Coffee,
+    title: t("service5.title"),
+    desc: t("service5.desc"),
+  },
+  {
+    icon: BadgeCheck,
+    title: t("service6.title"),
+    desc: t("service6.desc"),
+  },
+];
+
 export const services = [
   {
     icon: Sprout,

@@ -66,7 +66,7 @@ export default function About() {
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-primary text-primary-foreground shadow-xs transition-transform duration-300 group-hover:scale-110">
                   <value.icon className="h-5 w-5" />
                 </div>
-                <CardTitle className="text-base font-semibold leading-snug text-card-foreground">
+                <CardTitle className="text-lg font-semibold leading-snug text-card-foreground">
                   {value.title}
                 </CardTitle>
               </div>

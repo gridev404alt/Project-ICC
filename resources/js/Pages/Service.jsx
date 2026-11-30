@@ -3,11 +3,12 @@ import AppLayout from "@Layouts/AppLayout";
 import PageHero from "@Components/Shared/PageHero";
 import { Card, CardDescription, CardTitle } from "@Components/ui/card";
 import { Button } from "@Components/ui/button";
-import { services } from "@Constants/Services";
+import { getServices } from "@Constants/Services";
 import { useTranslation } from "../i18n";
 
 export default function Service() {
   const { t } = useTranslation("Services");
+  const services = getServices(t);
 
   return (
     <AppLayout
@@ -36,22 +37,24 @@ export default function Service() {
                 }`}
               >
                 <div>
-                  {/* Icon Container with contrasting brand accent */}
-                  <div
-                    className={`flex h-14 w-14 items-center justify-center rounded-2xl shadow-xs transition-transform duration-300 group-hover:scale-110 ${
-                      isEven
-                        ? "bg-primary text-primary-foreground"
-                        : "bg-secondary text-secondary-foreground"
-                    }`}
-                  >
-                    <service.icon className="h-6 w-6" />
+                  {/* Icon & Title kiri-kanan seperti pada halaman About */}
+                  <div className="flex items-center gap-4">
+                    <div
+                      className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl shadow-xs transition-transform duration-300 group-hover:scale-110 md:h-14 md:w-14 ${
+                        isEven
+                          ? "bg-primary text-primary-foreground"
+                          : "bg-secondary text-secondary-foreground"
+                      }`}
+                    >
+                      <service.icon className="h-6 w-6" />
+                    </div>
+
+                    <CardTitle className="text-lg font-semibold leading-tight text-inherit">
+                      {service.title}
+                    </CardTitle>
                   </div>
 
-                  <CardTitle className="mt-6 text-2xl font-semibold leading-tight text-inherit">
-                    {service.title}
-                  </CardTitle>
-
-                  <CardDescription className="mt-3 text-sm leading-relaxed text-inherit opacity-90">
+                  <CardDescription className="mt-4 text-sm leading-relaxed text-inherit opacity-90">
                     {service.desc}
                   </CardDescription>
                 </div>
@@ -65,10 +68,10 @@ export default function Service() {
       <section className="mx-auto max-w-7xl px-6 py-12">
         <Card className="mx-auto sm:w-[80%] rounded-3xl border border-border bg-card p-6 text-center shadow-xs ring-0 sm:p-6 md:p-10">
           <CardTitle className="text-2xl font-semibold text-card-foreground md:text-3xl">
-            Tertarik menjadi mitra ICC?
+            {t("cta.title")}
           </CardTitle>
           <CardDescription className="mx-auto max-w-xl text-sm leading-relaxed text-muted-foreground">
-            Tim kami siap membantu merancang skema kemitraan yang sesuai kebutuhan bisnis Anda.
+            {t("cta.desc")}
           </CardDescription>
           <div className="mt-4 flex justify-center">
             <Button
@@ -76,7 +79,7 @@ export default function Service() {
               size="lg"
               className="rounded-full px-8 py-6 text-sm font-semibold shadow-md transition-all duration-300 hover:scale-105 hover:shadow-primary/30"
             >
-              <Link href="/contact">Hubungi Tim Kami</Link>
+              <Link href="/contact">{t("cta.button")}</Link>
             </Button>
           </div>
         </Card>
