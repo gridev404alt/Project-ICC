@@ -1,0 +1,238 @@
+{
+  "Layout": {
+    "nav": {
+      "home": "Beranda",
+      "about": "Tentang Kami",
+      "outlet": "Toko",
+      "catalog": "Katalog",
+      "blog": "Blog",
+      "service": "Layanan",
+      "contact": "Kontak",
+      "switchLanguage": "Ganti Bahasa",
+      "toggleNav": "Buka navigasi"
+    },
+    "footer": {
+      "brand": "Indonesia Coffee Center",
+      "description": "Gerbang digital komoditas kopi nusantara, mengintegrasikan hulu ke hilir untuk ekosistem kopi yang berkelanjutan.",
+      "workshop": "Workshop",
+      "addressLine1": "Gedung Pusat Agrikultur Modern, Lantai 1 dan 2",
+      "addressLine2": "Jl. Kopi Nusantara No. 10, Jakarta, Indonesia",
+      "contact": "Informasi Kontak",
+      "email": "Email",
+      "phone": "Telepon",
+      "fax": "Fax"
+    }
+  },
+
+  "Home": {
+    "meta": {
+      "title": "Beranda",
+      "description": "Ekosistem digital untuk eksplorasi katalog kopi, layanan agronomi, outlet mitra, dan riset industri kopi Indonesia.",
+      "keywords": "kopi indonesia, indonesia coffee center, icc, biji kopi nusantara, green beans indonesia, specialty coffee, roastery indonesia, ekosistem kopi"
+    },
+    "hero": {
+      "title1": "Menghubungkan Rasa Kopi Nusantara",
+      "title2": "Dengan Satu Genggaman",
+      "description": "Selamat datang di Indonesia Coffee Center (ICC). Ekosistem digital untuk mengeksplorasi katalog kopi pilihan, layanan agronomi, sebaran outlet mitra, serta riset industri kopi terbaik dari hulu ke hilir.",
+      "cta": "Jelajahi Katalog Kopi",
+      "badge1": "Hub Kopi Digital Global",
+      "badge2": "Yang Terintegrasi",
+      "link1": "Layanan",
+      "link2": "Toko Kami",
+      "link3": "Hubungi Kami"
+    },
+    "intro": "Perjalanan panjang kami untuk senantiasa berbakti bagi negeri, memberikan kontribusi terbaik di setiap kepingan kopi yang Anda terima hari ini.",
+    "card": {
+      "volume": "Volume Katalog",
+      "name": "Green Beans Terdata",
+      "year": "Ton/Tahun",
+      "outlet": "Outlet dan Roastery",
+      "mitra": "Semua Mitra",
+      "count": "Titik Lokasi",
+      "link1": {
+        "shop": "Toko Dan",
+        "service": "Layanan Kami"
+      },
+      "link2": {
+        "img": "Katalog Kopi",
+        "all": "Semua",
+        "catalogue": "Katalog Kami",
+        "description": "Eksplorasi beragam jenis kopi Indonesia lengkap dengan skor cupping, profil proses, dan elevasi lahan."
+      },
+      "link3": {
+        "img": "Artikel dan Jurnal",
+        "article": "Artikel dan",
+        "journal": "Jurnal Hari Ini",
+        "description": "Publikasi artikel edukatif reguler seputar tren pasar kopi dunia, riset fermentasi terbaru, hingga tips produktivitas petani lokal."
+      }
+    },
+    "mitra": {
+      "label": "Semua mitra dalam pelayanan kami"
+    }
+  },
+
+  "About": {
+    "meta": {
+      "title": "Tentang Kami",
+      "description": "Mengenal Indonesia Coffee Center: visi, misi, dan komitmen menghubungkan ekosistem kopi nusantara dari hulu ke hilir.",
+      "keywords": "tentang icc, profil indonesia coffee center, visi misi icc, sejarah kopi indonesia, agrikultur kopi nusantara, industri kopi indonesia"
+    },
+    "hero": {
+      "page": "Tentang ICC",
+      "title": "Gerbang digital komoditas kopi nusantara",
+      "description": "Indonesia Coffee Center hadir sebagai jembatan antara petani, roastery, outlet, dan penikmat kopi di seluruh Indonesia."
+    },
+    "visi_lable": "Visi",
+    "visi_name": "Menjadi ekosistem kopi terintegrasi nomor satu di Asia Tenggara, mengangkat citra kopi Indonesia ke panggung dunia.",
+    "misi": {
+      "lable": "Misi",
+      "01": "Mengkurasi katalog green beans berstandar internasional.",
+      "02": "Memberdayakan petani dengan teknologi agronomi modern.",
+      "03": "Membangun jaringan outlet dan roastery mitra di seluruh Indonesia.",
+      "04": "Menerbitkan riset dan artikel edukatif seputar industri kopi."
+    },
+    "value_lable": "Nilai yang kami pegang",
+    "value1": {
+      "title": "Keberlanjutan",
+      "desc": "Mendukung praktik pertanian kopi yang berkelanjutan dan ramah lingkungan."
+    },
+    "value2": {
+      "title": "Jangkauan Global",
+      "desc": "Menghubungkan kopi nusantara dengan pasar dunia melalui ekosistem digital."
+    },
+    "value3": {
+      "title": "Pemberdayaan Petani",
+      "desc": "Memberi akses, edukasi, dan harga yang adil bagi petani kopi Indonesia."
+    },
+    "value4": {
+      "title": "Kualitas Terbaik",
+      "desc": "Kurasi katalog dengan standar cupping internasional di setiap kepingannya."
+    },
+    "static": {
+      "year": "Ton Green Beans/Tahun",
+      "mitra": "Outlet dan Roastery Mitra",
+      "farm": "Petani Binaan",
+      "province": "Provinsi Penghasil"
+    }
+  },
+
+  "Outlet": {
+    "meta": {
+      "title": "Toko",
+      "description": "Menemukan outlet kopi terdekat dengan kopi berkualitas dari para mitra pilihan Indonesia Coffee Center.",
+      "keywords": "outlet kopi, toko kopi, mitra icc, lokasi outlet, kopi indonesia, green beans, specialty coffee"
+    },
+    "hero": {
+      "page": "Gerai Kami",
+      "title": "42 outlet dan roastery mitra di seluruh Indonesia",
+      "description": "Kunjungi outlet ICC dan mitra roastery kami di kota terdekat dengan standar kualitas Indonesia Coffee Center."
+    }
+  },
+
+  "Catalog": {
+    "meta": {
+      "title": "Katalog",
+      "description": "Katalog lengkap biji kopi nusantara dari berbagai wilayah Indonesia dengan informasi provenance, profil rasa, dan spesifikasi roasting.",
+      "keywords": "katalog kopi indonesia, green beans, biji kopi arabika, robusta, kopi specialty, single origin, profil rasa kopi, roast level"
+    },
+    "hero": {
+      "page": "Katalog",
+      "title": "Eksplorasi green beans nusantara",
+      "description": "Dari Gayo hingga Bajawa, setiap kopi dalam katalog ICC dikurasi dengan standar cupping internasional."
+    }
+  },
+
+  "Blog": {
+    "meta": {
+      "title": "Blog",
+      "description": "Informasi terbaru seputar industri kopi, tren agrikultur, roasting, cupping, dan ekosistem kopi Indonesia.",
+      "keywords": "blog kopi, industri kopi indonesia, tren kopi, agrikultur kopi, roasting, cupping, berita kopi, panduan kopi"
+    },
+    "hero": {
+      "page": "Informasi Berita",
+      "title": "Artikel dan Jurnal hari ini",
+      "description": "Publikasi reguler seputar tren pasar kopi dunia, riset metode fermentasi terbaru, hingga tips produktivitas bagi petani lokal."
+    },
+    "link_read": "Baca Artikel"
+  },
+
+  "Services": {
+    "meta": {
+      "title": "Layanan",
+      "description": "Layanan terintegrasi dari agronomi, edukasi, hingga fasilitasi bisnis untuk mendukung pertumbuhan ekosistem kopi Indonesia.",
+      "keywords": "layanan kopi, jasa agrikultur, edukasi kopi, training roasting, cupping coffee, konsultasi kopi, sertifikasi kopi, mitra icc"
+    },
+    "hero": {
+      "page": "Layanan Kami",
+      "title": "Solusi terintegrasi industri kopi",
+      "description": "Indonesia Coffee Center menyediakan layanan terintegrasi mulai dari hulu hingga hilir untuk petani, roastery, dan outlet."
+    },
+    "service1": {
+      "title": "Layanan Agronomi",
+      "desc": "Konsultasi budidaya, pemilihan varietas, dan pendampingan teknis bagi petani kopi."
+    },
+    "service2": {
+      "title": "Kontrol Kualitas Cupping",
+      "desc": "Penilaian SCA, lab QC, dan sertifikasi mutu green beans sebelum masuk katalog."
+    },
+    "service3": {
+      "title": "Logistik dan Distribusi",
+      "desc": "Jaringan distribusi terintegrasi dari kebun ke roastery mitra di seluruh Indonesia."
+    },
+    "service4": {
+      "title": "Edukasi dan Riset",
+      "desc": "Publikasi jurnal, workshop barista, dan kelas Q grader bersertifikasi."
+    },
+    "service5": {
+      "title": "Kemitraan Roastery",
+      "desc": "Kemitraan supply green beans premium untuk roastery dengan harga transparan."
+    },
+    "service6": {
+      "title": "Sertifikasi Mitra",
+      "desc": "Program sertifikasi outlet dan roastery ICC untuk menjaga standar pelayanan."
+    },
+    "cta": {
+      "title": "Tertarik menjadi mitra ICC?",
+      "desc": "Tim kami siap membantu merancang skema kemitraan yang sesuai kebutuhan bisnis Anda.",
+      "button": "Hubungi Tim Kami"
+    }
+  },
+
+  "Contact": {
+    "meta": {
+      "title": "Kontak",
+      "description": "Hubungi Indonesia Coffee Center melalui berbagai kanal komunikasi untuk informasi, kemitraan, atau dukungan.",
+      "keywords": "kontak icc, hubungi kami, informasi kontak, email icc, telepon icc, alamat icc, pertanyaan kopi, kemitraan agrikultur"
+    },
+    "hero": {
+      "page": "Hubungi Kami",
+      "title": "Mari berbicara tentang kopi",
+      "description": "Punya pertanyaan tentang katalog, kemitraan, atau layanan kami? Tim Indonesia Coffee Center siap merespons dalam 1x24 jam."
+    },
+    "card": {
+      "info": "Informasi Kontak",
+      "desc": "Tim kami tersedia Senin sampai Jumat, pukul 09.00 sampai 18.00 WIB.",
+      "addr": {
+        "line1": "Gedung Pusat Agrikultur Modern, Lantai 1 dan 2",
+        "line2": "Jl. Kopi Nusantara No. 10, Jakarta"
+      },
+      "form": {
+        "send_message": "Kirim Pesan",
+        "desc_message": "Isi formulir di bawah dan tim kami akan menghubungi Anda kembali.",
+        "name": "Nama Lengkap",
+        "name_placeholder": "Contoh: Rizky Chandra",
+        "email": "Email",
+        "email_placeholder": "Contoh: chandra123@gmail.com",
+        "company": "Perusahaan",
+        "company_placeholder": "Contoh:  PT. Digital Teknologi",
+        "topic": "Topik",
+        "topic_placeholder": "Contoh: Kemitraan, Informasi, atau Lainnya",
+        "message": "Isi Pesan",
+        "message_placeholder": "Ceritakan kebutuhan apa yang ingin Anda sampaikan kepada ICC...",
+        "loading": "Mengirim Pesan...",
+        "success": "Pesan berhasil dikirim!",
+        "error": "Gagal mengirim pesan. Silahkan coba lagi."
+      }
+    }
+  }
+}

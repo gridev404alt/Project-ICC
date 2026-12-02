@@ -1,0 +1,238 @@
+{
+  "Layout": {
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "outlet": "Outlet",
+      "catalog": "Catalog",
+      "blog": "Blog",
+      "service": "Services",
+      "contact": "Contact",
+      "switchLanguage": "Switch Language",
+      "toggleNav": "Toggle navigation"
+    },
+    "footer": {
+      "brand": "Indonesia Coffee Center",
+      "description": "The digital gateway for archipelago coffee commodities, integrating upstream to downstream for a sustainable coffee ecosystem.",
+      "workshop": "Workshop",
+      "addressLine1": "Modern Agriculture Center Building, 1st & 2nd Floor",
+      "addressLine2": "Jl. Kopi Nusantara No. 10, Jakarta, Indonesia",
+      "contact": "Contact Information",
+      "email": "Email",
+      "phone": "Phone",
+      "fax": "Fax"
+    }
+  },
+
+  "Home": {
+    "meta": {
+      "title": "Home",
+      "description": "A digital ecosystem for exploring coffee catalogs, agronomy services, partner outlets, and Indonesian coffee industry research.",
+      "keywords": "Indonesian coffee, Indonesia Coffee Center, ICC, Nusantara coffee beans, green beans Indonesia, specialty coffee, Indonesian roastery, coffee ecosystem"
+    },
+    "hero": {
+      "title1": "Connecting Nusantara Coffee",
+      "title2": "With One Touch",
+      "description": "Welcome to the Indonesia Coffee Center (ICC). A digital ecosystem for exploring curated coffee catalogs, agronomy services, partner outlet networks, and top-tier coffee industry research from upstream to downstream.",
+      "cta": "Explore Coffee Catalog",
+      "badge1": "Global Digital Coffee Hub",
+      "badge2": "Integrated Coffee Ecosystem",
+      "link1": "Services",
+      "link2": "Our Shop",
+      "link3": "Contact Us"
+    },
+    "intro": "Our long journey to always serve the nation, giving the best contribution in every cup of coffee you receive today.",
+    "card": {
+      "volume": "Recorded Volume of",
+      "name": "Green Beans Catalog",
+      "year": "Ton/Year",
+      "outlet": "Outlet and Roastery",
+      "mitra": "All Partners",
+      "count": "Location Points",
+      "link1": {
+        "shop": "Our Store",
+        "service": "And Services"
+      },
+      "link2": {
+        "img": "Coffee Catalog",
+        "all": "All",
+        "catalogue": "Our Catalogs",
+        "description": "Exploring various types of Indonesian coffee complete with cupping scores, process profiles, and land elevation."
+      },
+      "link3": {
+        "img": "Articles and Journals",
+        "article": "Today's",
+        "journal": "Articles and Journals",
+        "description": "Regular publication of educational articles about global coffee market trends, the latest fermentation research, and productivity tips for local farmers."
+      }
+    },
+    "mitra": {
+      "label": "All partners in our services"
+    }
+  },
+
+  "About": {
+    "meta": {
+      "title": "About",
+      "description": "Getting to Know Indonesia Coffee Center: vision, mission, and commitment to connecting the archipelago's coffee ecosystem from upstream to downstream.",
+      "keywords": "about ICC, profile of the Indonesia Coffee Center, ICC’s vision and mission, history of Indonesian coffee, archipelago coffee agriculture, Indonesian coffee industry"
+    },
+    "hero": {
+      "page": "About ICC",
+      "title": "Digital gateway for archipelago coffee commodities",
+      "description": "Indonesia Coffee Center is here as a bridge between farmers, roasteries, outlets, and coffee lovers all over Indonesia."
+    },
+    "visi_lable": "Vision",
+    "visi_name": "To become the number one integrated coffee ecosystem in Southeast Asia, raising the image of Indonesian coffee on the world stage.",
+    "misi": {
+      "lable": "Mission",
+      "01": "Curating an international-standard green beans catalog.",
+      "02": "Empowering farmers with modern agronomy technology.",
+      "03": "Building a network of partner outlets and roasteries all over Indonesia.",
+      "04": "Publishing research and educational articles about the coffee industry."
+    },
+    "value_lable": "The values we hold",
+    "value1": {
+      "title": "Sustainability",
+      "desc": "Supporting sustainable and eco-friendly coffee farming practices."
+    },
+    "value2": {
+      "title": "Global Reach",
+      "desc": "Connecting Indonesian coffee with the world market through a digital ecosystem."
+    },
+    "value3": {
+      "title": "Farmer Empowerment",
+      "desc": "Giving access, education, and fair prices to Indonesian coffee farmers."
+    },
+    "value4": {
+      "title": "Best Quality",
+      "desc": "Curating catalogs with international cupping standards in every piece."
+    },
+    "static": {
+      "year": "Ton of Green Beans/Year",
+      "mitra": "Partner Outlets and Roastery",
+      "farm": "Supported Farmers",
+      "province": "Producing Provinces"
+    }
+  },
+
+  "Outlet": {
+    "meta": {
+      "title": "Outlet",
+      "description": "Find the nearest coffee outlet with quality coffee from selected partners of the Indonesia Coffee Center.",
+      "keywords": "coffee outlet, coffee shop, ICC partner, outlet location, Indonesian coffee, green beans, specialty coffee"
+    },
+    "hero": {
+      "page": "Our Outlet",
+      "title": "42 partner outlets and roasteries across Indonesia",
+      "description": "Visit ICC outlets and our roastery partners in the nearest city with Indonesian Coffee Center quality standards."
+    }
+  },
+
+  "Catalog": {
+    "meta": {
+      "title": "Catalog",
+      "description": "A complete catalog of Nusantara coffee beans from various regions of Indonesia with information on provenance, flavor profiles, and roasting specifications.",
+      "keywords": "Indonesian coffee catalog, green beans, Arabica coffee beans, Robusta, specialty coffee, single origin, coffee flavor profile, roast level"
+    },
+    "hero": {
+      "page": "Catalog",
+      "title": "Exploring Nusantara green beans",
+      "description": "From Gayo to Bajawa, every coffee in the ICC catalog is curated to international cupping standards."
+    }
+  },
+
+  "Blog": {
+    "meta": {
+      "title": "Blog",
+      "description": "The latest information about the coffee industry, agriculture trends, roasting, cupping, and Indonesia's coffee ecosystem.",
+      "keywords": "coffee blog, Indonesian coffee industry, coffee trends, coffee agriculture, roasting, cupping, coffee news, coffee guide"
+    },
+    "hero": {
+      "page": "News Information",
+      "title": "Today's Articles and Journals",
+      "description": "Regular publications about global coffee market trends, the latest fermentation method research, and productivity tips for local farmers."
+    },
+    "link_read": "Read Article"
+  },
+
+  "Services": {
+    "meta": {
+      "title": "Services",
+      "description": "Integrated services from agronomy, education, to business facilitation to support the growth of Indonesia's coffee ecosystem.",
+      "keywords": "coffee services, agricultural services, coffee education, roasting training, coffee cupping, coffee consulting, coffee certification, ICC partners"
+    },
+    "hero": {
+      "page": "Our Services",
+      "title": "Integrated solutions for the coffee industry",
+      "description": "Indonesia Coffee Center provides integrated services from upstream to downstream for farmers, roasteries, and outlets."
+    },
+    "service1": {
+      "title": "Agronomy Services",
+      "desc": "Cultivation consulting, variety selection, and technical assistance for coffee farmers."
+    },
+    "service2": {
+      "title": "Cupping Quality Control",
+      "desc": "SCA scoring, QC lab testing, and green bean quality certification before entering the catalog."
+    },
+    "service3": {
+      "title": "Logistics and Distribution",
+      "desc": "Integrated distribution network from farms to partner roasteries across Indonesia."
+    },
+    "service4": {
+      "title": "Education and Research",
+      "desc": "Journal publications, barista workshops, and certified Q grader courses."
+    },
+    "service5": {
+      "title": "Roastery Partnership",
+      "desc": "Premium green bean supply partnership for roasteries with transparent pricing."
+    },
+    "service6": {
+      "title": "Partner Certification",
+      "desc": "ICC outlet and roastery certification program to maintain service standards."
+    },
+    "cta": {
+      "title": "Interested in partnering with ICC?",
+      "desc": "Our team is ready to help design a partnership scheme that fits your business needs.",
+      "button": "Contact Our Team"
+    }
+  },
+
+  "Contact": {
+    "meta": {
+      "title": "Contact",
+      "description": "Contact the Indonesia Coffee Center through various communication channels for information, partnerships, or support.",
+      "keywords": "ICC contact, reach out to us, contact information, ICC email, ICC phone, ICC address, coffee questions, agricultural partnerships"
+    },
+    "hero": {
+      "page": "Contact Us",
+      "title": "Let's talk about coffee",
+      "description": "Have questions about our catalog, partnerships, or services? The Indonesia Coffee Center team is ready to respond within 24 hours."
+    },
+    "card": {
+      "info": "Contact Information",
+      "desc": "Our team is available Monday to Friday, from 09.00 to 18.00 WIB.",
+      "addr": {
+        "line1": "Modern Agriculture Center Building, 1st and 2nd Floor",
+        "line2": "10 Nusantara Coffee Street, Jakarta"
+      },
+      "form": {
+        "send_message": "Send Message",
+        "desc_message": "Fill out the form below and our team will get back to you.",
+        "name": "Full Name",
+        "name_placeholder": "e.g: Rizky Chandra",
+        "email": "Email",
+        "email_placeholder": "e.g: chandra123@gmail.com",
+        "company": "Company",
+        "company_placeholder": "e.g:  PT. Digital Technology",
+        "topic": "Topic",
+        "topic_placeholder": "e.g: Partnership, Information, or Others",
+        "message": "Message Content",
+        "message_placeholder": "Tell me what needs you want to convey to the ICC...",
+        "loading": "Sending Message...",
+        "success": "Send messages successfuly!",
+        "error": "Failed to send message. Please try again."
+      }
+    }
+  }
+}

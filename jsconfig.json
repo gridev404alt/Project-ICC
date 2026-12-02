@@ -3,6 +3,7 @@
     "baseUrl": ".",
     "paths": {
       "@Components/*": ["resources/js/Components/*"],
+      "@Constants/*": ["resources/js/Constants/*"],
       "@Layouts/*": ["resources/js/Layouts/*"],
       "@Lib/*": ["resources/js/Lib/*"],
       "@/*": ["resources/js/Pages/*"]

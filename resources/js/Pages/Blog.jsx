@@ -6,27 +6,28 @@ import { Card, CardDescription, CardTitle } from "@Components/ui/card";
 import { Badge } from "@Components/ui/badge";
 import { Separator } from "@Components/ui/separator";
 import { Articles } from "@Constants/Articles";
+import { useTranslation } from "../i18n";
 
 export default function Blog() {
   const [feature, ...rest] = Articles;
+  const { t } = useTranslation("Blog");
 
   return (
     <AppLayout
-      title="Blog"
-      description="Artikel dan jurnal seputar tren pasar kopi dunia, riset metode fermentasi, dan tips produktivitas bagi petani lokal."
+      title={t("meta.title")}
+      description={t("meta.description")}
+      keywords={t("meta.keywords")}
     >
       <PageHero
-        page="Blog dan Jurnal"
-        title="Artikel dan jurnal hari ini"
-        description="Publikasi reguler seputar tren pasar kopi dunia, riset metode fermentasi terbaru, hingga tips produktivitas bagi petani lokal."
+        page={t("hero.page")}
+        title={t("hero.title")}
+        description={t("hero.description")}
       />
 
       <section className="mx-auto max-w-7xl px-6 py-12">
         <article className="grid items-stretch gap-0 overflow-hidden rounded-3xl border border-border md:grid-cols-2">
           <div className="bg-primary p-10 text-primary-foreground">
-            <Badge
-              className="rounded-full border-0 bg-secondary px-3 py-1 text-xs font-semibold uppercase tracking-widest text-secondary-foreground shadow-xs"
-            >
+            <Badge className="rounded-full border-0 bg-secondary px-3 py-1 text-xs font-semibold uppercase tracking-widest text-secondary-foreground shadow-xs">
               Featured - {feature.tag}
             </Badge>
 
@@ -47,7 +48,7 @@ export default function Blog() {
               href={`/blog/${feature.slug}`}
               className="group inline-flex items-center gap-2 rounded-full border border-primary px-6 py-3 text-sm font-medium text-primary transition hover:bg-primary hover:text-primary-foreground"
             >
-              <span>Baca artikel</span>
+              <span>{t("link_read")}</span>
               <ArrowRight className="h-4 w-4 transition-transform duration-300 ease-out group-hover:translate-x-1" />
             </Link>
           </div>

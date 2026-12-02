@@ -1,13 +1,6 @@
 import { useState } from "react";
 import { Link } from "@inertiajs/react";
-import {
-  ArrowLeft,
-  ArrowRight,
-  Calendar,
-  Check,
-  Clock,
-  Share2,
-} from "lucide-react";
+import { ArrowLeft, ArrowRight, Calendar, Check, Clock, Share2 } from "lucide-react";
 import AppLayout from "@Layouts/AppLayout";
 import { Card, CardDescription, CardTitle } from "@Components/ui/card";
 import { Badge } from "@Components/ui/badge";
@@ -22,9 +15,7 @@ export default function BlogDetail({ slug }) {
   const article = Articles.find((item) => item.slug === slug) || Articles[0];
 
   // Artikel rekomendasi terkait (di luar artikel aktif)
-  const relatedArticles = Articles
-    .filter((item) => item.slug !== article.slug)
-    .slice(0, 2);
+  const relatedArticles = Articles.filter((item) => item.slug !== article.slug).slice(0, 2);
 
   const handleShare = () => {
     if (typeof window !== "undefined") {
@@ -38,6 +29,7 @@ export default function BlogDetail({ slug }) {
     <AppLayout
       title={article.title}
       description={article.excerpt}
+      keywords={`${article.title}, ${article.category || "kopi"}, artikel kopi icc, blog kopi indonesia`}
     >
       {/* Navigasi Kembali */}
       <div className="mx-auto max-w-4xl px-6 pt-6">
@@ -101,7 +93,11 @@ export default function BlogDetail({ slug }) {
               onClick={handleShare}
               className="gap-2 rounded-full text-xs font-medium"
             >
-              {copied ? <Check className="h-3.5 w-3.5 text-primary" /> : <Share2 className="h-3.5 w-3.5" />}
+              {copied ? (
+                <Check className="h-3.5 w-3.5 text-primary" />
+              ) : (
+                <Share2 className="h-3.5 w-3.5" />
+              )}
               <span>{copied ? "Tautan Tersalin!" : "Bagikan"}</span>
             </Button>
           </div>
@@ -132,7 +128,10 @@ export default function BlogDetail({ slug }) {
             }
             if (block.type === "heading") {
               return (
-                <h2 key={index} className="pt-6 text-2xl font-semibold leading-snug text-foreground md:text-3xl">
+                <h2
+                  key={index}
+                  className="pt-6 text-2xl font-semibold leading-snug text-foreground md:text-3xl"
+                >
                   {block.text}
                 </h2>
               );
@@ -156,7 +155,10 @@ export default function BlogDetail({ slug }) {
             }
             if (block.type === "list") {
               return (
-                <Card key={index} className="my-6 rounded-2xl border border-border bg-card p-6 shadow-xs ring-0 md:p-8">
+                <Card
+                  key={index}
+                  className="my-6 rounded-2xl border border-border bg-card p-6 shadow-xs ring-0 md:p-8"
+                >
                   <ul className="space-y-3.5 text-sm leading-relaxed text-foreground/85 md:text-base">
                     {block.items.map((item, itemIdx) => (
                       <li key={itemIdx} className="flex items-start gap-3">
@@ -174,8 +176,13 @@ export default function BlogDetail({ slug }) {
 
         {/* Footer Tag Kategori */}
         <div className="mt-12 flex flex-wrap items-center gap-2 border-t border-border pt-6">
-          <span className="text-xs font-medium uppercase tracking-wider text-muted-foreground">Kategori:</span>
-          <Badge variant="outline" className="rounded-full border-primary/20 bg-primary/10 text-primary">
+          <span className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
+            Kategori:
+          </span>
+          <Badge
+            variant="outline"
+            className="rounded-full border-primary/20 bg-primary/10 text-primary"
+          >
             {article.tag}
           </Badge>
           <Badge variant="outline" className="rounded-full border-border text-muted-foreground">
@@ -197,7 +204,11 @@ export default function BlogDetail({ slug }) {
                 Artikel Terkait
               </h3>
             </div>
-            <Button asChild variant="outline" className="group hidden rounded-full gap-2 px-4 sm:inline-flex">
+            <Button
+              asChild
+              variant="outline"
+              className="group hidden rounded-full gap-2 px-4 sm:inline-flex"
+            >
               <Link href="/blog">
                 <span>Lihat Semua Artikel</span>
                 <ArrowRight className="h-4 w-4 transition-transform duration-300 ease-out group-hover:translate-x-1" />

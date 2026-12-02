@@ -6,17 +6,21 @@ import { Label } from "@Components/ui/label";
 import { Textarea } from "@Components/ui/textarea";
 import { Input } from "@Components/ui/input";
 import { Button } from "@Components/ui/button";
+import { useTranslation } from "../i18n";
 
 export default function Contact() {
+  const { t } = useTranslation("Contact");
+
   return (
     <AppLayout
-      title="Contact"
-      description="Hubungi tim Indonesia Coffee Center untuk kemitraan, konsultasi, atau pertanyaan seputar layanan kami."
+      title={t("meta.title")}
+      description={t("meta.description")}
+      keywords={t("meta.keywords")}
     >
       <PageHero
-        page="Contact"
-        title="Mari bicara tentang kopi"
-        description="Punya pertanyaan tentang katalog, kemitraan, atau layanan kami? Tim Indonesia Coffee Center siap merespons dalam 1x24 jam."
+        page={t("hero.page")}
+        title={t("hero.title")}
+        description={t("hero.description")}
       />
 
       <section className="mx-auto max-w-7xl px-6 py-12">
@@ -25,10 +29,10 @@ export default function Contact() {
           <aside className="space-y-5 lg:col-span-2">
             <Card className="rounded-3xl border-0 bg-primary p-8 text-primary-foreground shadow-md ring-0 md:p-10">
               <CardTitle className="text-2xl font-semibold text-primary-foreground md:text-3xl">
-                Informasi kontak
+                {t("card.info")}
               </CardTitle>
               <CardDescription className="text-sm leading-relaxed text-primary-foreground/90">
-                Tim kami tersedia Senin sampai Jumat, pukul 09.00 sampai 18.00 WIB.
+                {t("card.desc")}
               </CardDescription>
 
               <CardContent className="space-y-6 p-0 text-sm">
@@ -50,7 +54,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="text-xs font-medium uppercase tracking-wider text-primary-foreground/75">
-                      Telepon
+                      No. Telp
                     </p>
                     <p className="mt-0.5 font-medium text-primary-foreground">+62 21 0000 0000</p>
                   </div>
@@ -65,8 +69,9 @@ export default function Contact() {
                       Workshop
                     </p>
                     <p className="mt-0.5 font-medium leading-relaxed text-primary-foreground">
-                      Gedung Pusat Agrikultur Modern, Lantai 1 dan 2<br />
-                      Jl. Kopi Nusantara No. 10, Jakarta
+                      {t("card.addr.line1")}
+                      <br />
+                      {t("card.addr.line2")}
                     </p>
                   </div>
                 </div>
@@ -79,27 +84,27 @@ export default function Contact() {
             <form className="space-y-6" onSubmit={(event) => event.preventDefault()}>
               <div>
                 <CardTitle className="text-2xl font-semibold text-card-foreground md:text-3xl">
-                  Kirim pesan
+                  {t("card.form.send_message")}
                 </CardTitle>
                 <CardDescription className="mt-5 text-sm text-muted-foreground">
-                  Isi formulir di bawah dan tim kami akan menghubungi Anda kembali.
+                  {t("card.form.desc_message")}
                 </CardDescription>
               </div>
 
               <div className="grid gap-4 sm:grid-cols-2">
-                <Field label="Nama lengkap" placeholder="Nama Anda" />
-                <Field label="Email" type="email" placeholder="email@domain.com" />
-                <Field label="Perusahaan" placeholder="Opsional" />
-                <Field label="Topik" placeholder="Kemitraan, katalog, dll." />
+                <Field label={t("card.form.name")} placeholder={t("card.form.name_placeholder")} />
+                <Field label={t("card.form.email")} type="email" placeholder={t("card.form.email_placeholder")} />
+                <Field label={t("card.form.company")} placeholder={t("card.form.company_placeholder")} />
+                <Field label={t("card.form.topic")} placeholder={t("card.form.topic_placeholder")} />
               </div>
 
               <div className="space-y-2">
                 <Label className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
-                  Pesan
+                  {t("card.form.message")}
                 </Label>
                 <Textarea
                   rows={5}
-                  placeholder="Ceritakan kebutuhan Anda..."
+                  placeholder={t("card.form.message_placeholder")}
                   className="min-h-[140px] rounded-2xl border-input bg-background p-4 text-sm transition focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
                 />
               </div>
@@ -110,7 +115,7 @@ export default function Contact() {
                 className="inline-flex items-center gap-2 rounded-full bg-secondary px-8 py-5 text-sm font-semibold text-secondary-foreground shadow-md transition-all duration-300 hover:scale-105 hover:bg-secondary/90 hover:shadow-secondary/30"
               >
                 <Send className="h-4 w-4" />
-                <span>Kirim pesan</span>
+                <span>{t("card.form.send_message")}</span>
               </Button>
             </form>
           </Card>
