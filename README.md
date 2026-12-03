@@ -28,7 +28,7 @@ _Menghubungkan Petani, Roastery, Outlet Mitra, dan Penikmat Kopi Indonesia_
 **Indonesia Coffee Center (ICC)** adalah platform web terintegrasi yang dibangun untuk mendukung ekosistem industri kopi Indonesia dari hulu hingga hilir. Proyek ini menggabungkan dua pilar utama dalam satu aplikasi monolitik modern:
 
 1. **Portal Publik (Inertia.js + React 19)**: Antarmuka publik yang responsif dan bilingual (`ID` / `EN`) untuk menampilkan profil ICC, visi & misi, layanan terintegrasi, katalog *green beans* nusantara, daftar cabang/outlet mitra, jurnal artikel kopi, serta kanal kontak kemitraan.
-2. **Panel Administrasi (Filament v5)**: Back-office admin panel di endpoint `/admin` untuk manajemen pengguna (`Users`) yang terhubung langsung dengan skema database Laravel.
+2. **Panel Administrasi (Filament v5)**: Back-office admin panel siap pakai di endpoint `/admin` (konfigurasi default `AdminPanelProvider`) untuk pengelolaan konten website.
 
 ---
 
@@ -48,10 +48,10 @@ Aplikasi berjalan di atas **Laravel 12** sebagai inti backend dengan **Inertia.j
          ▼                                                   ▼
 ┌─────────────────────────────────┐       ┌─────────────────────────────────┐
 │     Portal Publik ICC           │       │     Admin Panel Management      │
-│     (resources/js/Pages)        │       │     (app/Filament/Resources)    │
+│     (resources/js/Pages)        │       │     (AdminPanelProvider)        │
 ├─────────────────────────────────┤       ├─────────────────────────────────┤
-│ • Inertia.js React v3.3 Bridge  │       │ • Filament v5 AdminPanelProvider│
-│ • UI: Shadcn UI (Radix) + TW v4 │       │ • UsersResource                 │
+│ • Inertia.js React v3.3 Bridge  │       │ • Filament v5 Default Panel     │
+│ • UI: Shadcn UI (Radix) + TW v4 │       │ • Login & Dashboard Bawaan      │
 │ • i18n: ID / EN (JSON Locale)   │       │ • Auth Middleware Protected     │
 │ • SEO: PageMeta & PageHero      │       │ • Endpoint: /admin              │
 │ • Aliases: @Components, @Pages  │       │                                 │
@@ -91,7 +91,7 @@ Aplikasi berjalan di atas **Laravel 12** sebagai inti backend dengan **Inertia.j
 
 ### 3. 🛠️ Panel Admin Filament (`/admin`)
 
-- **Manajemen Pengguna (`UsersResource`)**: Pengelolaan akun pengguna langsung dari dashboard `/admin`.
+- **Panel Default Filament v5**: Halaman login (`/admin/login`) dan dashboard admin (`AdminPanelProvider`) yang siap ditambahkan resource untuk manajemen data dinamis (seperti Outlet, Catalog, dan Blog).
 
 ---
 
@@ -123,9 +123,6 @@ Aplikasi berjalan di atas **Laravel 12** sebagai inti backend dengan **Inertia.j
 ```text
 Project-ICC/
 ├── app/
-│   ├── Filament/
-│   │   └── Resources/
-│   │       └── Users/                  # Resource Filament manajemen user
 │   ├── Http/
 │   │   ├── Controllers/                # Base Controller
 │   │   └── Middleware/                 # HandleInertiaRequests
