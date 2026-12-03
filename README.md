@@ -28,7 +28,7 @@ _Menghubungkan Petani, Roastery, Outlet Mitra, dan Penikmat Kopi Indonesia_
 **Indonesia Coffee Center (ICC)** adalah platform web terintegrasi yang dibangun untuk mendukung ekosistem industri kopi Indonesia dari hulu hingga hilir. Proyek ini menggabungkan dua pilar utama dalam satu aplikasi monolitik modern:
 
 1. **Portal Publik (Inertia.js + React 19)**: Antarmuka publik yang responsif dan bilingual (`ID` / `EN`) untuk menampilkan profil ICC, visi & misi, layanan terintegrasi, katalog *green beans* nusantara, daftar cabang/outlet mitra, jurnal artikel kopi, serta kanal kontak kemitraan.
-2. **Panel Administrasi (Filament v5)**: Back-office admin panel di endpoint `/admin` untuk manajemen pengguna dan kategori berita (`NewsCategories`) yang terhubung langsung dengan skema database Laravel.
+2. **Panel Administrasi (Filament v5)**: Back-office admin panel di endpoint `/admin` untuk manajemen pengguna (`Users`) yang terhubung langsung dengan skema database Laravel.
 
 ---
 
@@ -52,9 +52,9 @@ Aplikasi berjalan di atas **Laravel 12** sebagai inti backend dengan **Inertia.j
 ├─────────────────────────────────┤       ├─────────────────────────────────┤
 │ • Inertia.js React v3.3 Bridge  │       │ • Filament v5 AdminPanelProvider│
 │ • UI: Shadcn UI (Radix) + TW v4 │       │ • UsersResource                 │
-│ • i18n: ID / EN (JSON Locale)   │       │ • NewsCategoriesResource        │
-│ • SEO: PageMeta & PageHero      │       │ • Auth Middleware Protected     │
-│ • Aliases: @Components, @Pages  │       │ • Endpoint: /admin              │
+│ • i18n: ID / EN (JSON Locale)   │       │ • Auth Middleware Protected     │
+│ • SEO: PageMeta & PageHero      │       │ • Endpoint: /admin              │
+│ • Aliases: @Components, @Pages  │       │                                 │
 └────────────────┬────────────────┘       └────────────────┬────────────────┘
                  │                                         │
                  │ Inertia Protocol + Ziggy                │ Eloquent ORM
@@ -92,7 +92,6 @@ Aplikasi berjalan di atas **Laravel 12** sebagai inti backend dengan **Inertia.j
 ### 3. 🛠️ Panel Admin Filament (`/admin`)
 
 - **Manajemen Pengguna (`UsersResource`)**: Pengelolaan akun pengguna langsung dari dashboard `/admin`.
-- **Kategori Berita (`NewsCategoriesResource`)**: Manajemen data kategori berita (`name`, `selected_filter`) lengkap dengan dukungan `SoftDeletes`.
 
 ---
 
@@ -126,12 +125,11 @@ Project-ICC/
 ├── app/
 │   ├── Filament/
 │   │   └── Resources/
-│   │       ├── NewsCategories/         # Resource Filament kategori berita (Form, Table, Pages)
 │   │       └── Users/                  # Resource Filament manajemen user
 │   ├── Http/
 │   │   ├── Controllers/                # Base Controller
 │   │   └── Middleware/                 # HandleInertiaRequests
-│   ├── Models/                         # User, NewsCategory (SoftDeletes)
+│   ├── Models/                         # Model User
 │   └── Providers/
 │       ├── AppServiceProvider.php
 │       └── Filament/
@@ -139,7 +137,7 @@ Project-ICC/
 │
 ├── database/
 │   ├── factories/                      # UserFactory
-│   ├── migrations/                     # users, cache, jobs, personal_access_tokens, news_categories
+│   ├── migrations/                     # users, cache, jobs (bawaan default Laravel)
 │   └── seeders/                        # DatabaseSeeder
 │
 ├── public/
