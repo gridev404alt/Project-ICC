@@ -15,6 +15,7 @@ _Menghubungkan Petani, Roastery, Outlet Mitra, dan Penikmat Kopi Indonesia_
     <img src="https://img.shields.io/badge/Filament_5-FDAE4B?style=for-the-badge&logo=laravel&logoColor=white" alt="Filament 5" />
     <img src="https://img.shields.io/badge/Tailwind_CSS_4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS 4" />
     <img src="https://img.shields.io/badge/Vite_6-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite 6" />
+    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
     <img src="https://img.shields.io/badge/i18n-ID_%7C_EN-12301E?style=for-the-badge" alt="Multi-Language ID & EN" />
     <img src="https://img.shields.io/badge/License-MIT-4B5563?style=for-the-badge" alt="License: MIT" />
   </p>
@@ -64,7 +65,7 @@ Aplikasi berjalan di atas **Laravel 12** sebagai inti backend dengan **Inertia.j
 │ • Routing: routes/web.php & HandleInertiaRequests Middleware           │
 │ • Auth & API Readiness: Laravel Sanctum v4                             │
 │ • Translation Utility: stichoza/google-translate-php                   │
-│ • Default Engine: SQLite (Konfigurabel ke MySQL / PostgreSQL via .env) │
+│ • Database Engine: MySQL (`utf8mb4_unicode_ci`)                        │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -100,6 +101,7 @@ Aplikasi berjalan di atas **Laravel 12** sebagai inti backend dengan **Inertia.j
 ### Backend Core & Admin (`composer.json`)
 
 - **Framework**: [Laravel 12](https://laravel.com/) (`^12.0`, PHP `>= 8.2`)
+- **Database**: [MySQL](https://www.mysql.com/) (`mysql` driver dengan charset `utf8mb4` & collation `utf8mb4_unicode_ci`)
 - **Frontend Bridge**: [Inertia Laravel v3.1](https://inertiajs.com/) & [Tighten Ziggy v2.6](https://github.com/tighten/ziggy)
 - **Admin Panel**: [Filament v5.6](https://filamentphp.com/)
 - **Auth & Token**: [Laravel Sanctum v4.0](https://laravel.com/docs/sanctum)
@@ -180,9 +182,10 @@ Project-ICC/
 
 ### 1. Kebutuhan Sistem
 
-- **PHP** `>= 8.2` (ekstensi standar Laravel & `pdo_sqlite` / `pdo_mysql` / `pdo_pgsql`)
+- **PHP** `>= 8.2` (ekstensi standar Laravel & `pdo_mysql`, `mysqli`)
 - **Composer** `>= 2.x`
 - **Node.js** & **NPM**
+- **MySQL** `>= 8.0` / MariaDB (via Laragon, XAMPP, Docker, atau MySQL Server)
 
 ### 2. Langkah Instalasi
 
@@ -200,22 +203,24 @@ cp .env.example .env
 php artisan key:generate
 ```
 
-### 3. Konfigurasi Database & Akun Admin
+### 3. Konfigurasi Database MySQL & Akun Admin
 
-Secara default, `.env.example` menggunakan database **SQLite** (`DB_CONNECTION=sqlite`). Buat file database jika belum ada lalu jalankan migrasi:
+Buat database baru di MySQL (misalnya `project_icc`), lalu sesuaikan konfigurasi pada file `.env`:
 
-```bash
-# Windows PowerShell
-New-Item -ItemType File -Path database/database.sqlite -Force
-
-# Linux / macOS / Git Bash
-touch database/database.sqlite
-
-# Jalankan migrasi database
-php artisan migrate
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=project_icc
+DB_USERNAME=root
+DB_PASSWORD=
 ```
 
-*(Jika menggunakan MySQL/PostgreSQL, ubah variabel `DB_CONNECTION`, `DB_HOST`, `DB_PORT`, `DB_DATABASE`, `DB_USERNAME`, dan `DB_PASSWORD` di file `.env` sebelum menjalankan `php artisan migrate`.)*
+Setelah database dibuat dan koneksi `.env` sesuai, jalankan migrasi tabel Laravel:
+
+```bash
+php artisan migrate
+```
 
 Untuk membuat akun admin agar dapat login ke panel **Filament** (`/admin`):
 
