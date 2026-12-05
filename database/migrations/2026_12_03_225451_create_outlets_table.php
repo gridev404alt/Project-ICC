@@ -17,8 +17,8 @@ return new class extends Migration
             $table->string('city')->index();
             $table->text('address');
             $table->string('phone', 15);
-            $table->time('date_open');
-            $table->time('date_close');
+            $table->time('opening_time');
+            $table->time('closing_time');
             $table->string('link')->nullable();
             $table->timestamps();
         });

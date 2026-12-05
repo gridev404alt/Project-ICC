@@ -11,8 +11,15 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('beans', function (Blueprint $table) {
+        Schema::create('catalogs', function (Blueprint $table) {
             $table->id();
+            $table->string('name');
+            $table->string('city')->index();
+            $table->string('title');
+            $table->string('subtitle');
+            $table->string('type')->index();
+            $table->string('elevation')->nullable();
+            $table->integer('rating')->nullable();
             $table->timestamps();
         });
     }
@@ -22,6 +29,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('beans');
+        Schema::dropIfExists('catalogs');
     }
 };

@@ -11,15 +11,15 @@ class Outlet extends Model
         'city',
         'address',
         'phone',
-        'date_open',
-        'date_close',
+        'opening_time',
+        'closing_time',
         'link',
     ];
 
     // Format jam
     public function getDateOpenCloseAttribute($value)
     {
-        return $this->date_open . ' - ' . $this->date_close;
+        return $this->opening_time . ' - ' . $this->closing_time;
     }
 
     // Format hari
