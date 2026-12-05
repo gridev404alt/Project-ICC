@@ -13,6 +13,13 @@ return new class extends Migration
     {
         Schema::create('outlets', function (Blueprint $table) {
             $table->id();
+            $table->string('name');
+            $table->string('city')->index();
+            $table->text('address');
+            $table->string('phone', 15);
+            $table->time('date_open');
+            $table->time('date_close');
+            $table->string('link')->nullable();
             $table->timestamps();
         });
     }
