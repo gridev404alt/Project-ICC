@@ -2,10 +2,22 @@
 
 namespace App\Models;
 
+use App\Enums\OutletCity;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 
 class Outlet extends Model
 {
+    private const DAY_MAP = [
+        1 => 'Senin',
+        2 => 'Selasa',
+        3 => 'Rabu',
+        4 => 'Kamis',
+        5 => 'Jumat',
+        6 => 'Sabtu',
+        7 => 'Minggu',
+    ];
+
     protected $fillable = [
         'name',
         'city',
@@ -16,41 +28,45 @@ class Outlet extends Model
         'link',
     ];
 
-    // Format jam
-    public function getDateOpenCloseAttribute($value)
+    protected function casts(): array
     {
-        return $this->opening_time . ' - ' . $this->closing_time;
+        return [
+            'city' => OutletCity::class,
+        ];
     }
 
-    // Format hari
-    public function getDayAttribute($value)
+    public function getDateOpenCloseAttribute(): string
     {
-        $day = date('N', strtotime($this->created_at));
+        $open = substr((string) $this->opening_time, 0, 5);
+        $close = substr((string) $this->closing_time, 0, 5);
 
-        return $this->day_map[$day] ?? $this->day_map[1];
+        return trim("{$open} - {$close}", ' -');
     }
 
-    private $day_map = [
-        1 => 'Senin',
-        2 => 'Selasa',
-        3 => 'Rabu',
-        4 => 'Kamis',
-        5 => 'Jumat',
-        6 => 'Sabtu',
-        7 => 'Minggu',
-    ];
-
-    // Scope untuk query
-    public function scopeSearch($query, $term)
+    public function getDayAttribute(): string
     {
-        return $query->where('name', 'LIKE', "%$term%")
-            ->orWhere('city', 'LIKE', "%$term%")
-            ->orWhere('address', 'LIKE', "%$term%");
+        $timestamp = $this->created_at ? strtotime((string) $this->created_at) : time();
+        $day = (int) date('N', $timestamp);
+
+        return self::DAY_MAP[$day] ?? self::DAY_MAP[1];
     }
 
-    public function scopeFilterByCity($query, $city)
+    public function scopeSearch(Builder $query, ?string $term): Builder
     {
-        if (!$city || $city === 'all') {
+        if (blank($term)) {
+            return $query;
+        }
+
+        return $query->where(function (Builder $q) use ($term) {
+            $q->where('name', 'LIKE', "%{$term}%")
+                ->orWhere('city', 'LIKE', "%{$term}%")
+                ->orWhere('address', 'LIKE', "%{$term}%");
+        });
+    }
+
+    public function scopeFilterByCity(Builder $query, ?string $city): Builder
+    {
+        if (blank($city) || $city === 'all') {
             return $query;
         }
 

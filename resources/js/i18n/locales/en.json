@@ -148,9 +148,9 @@
       "description": "From Gayo to Bajawa, every coffee in the ICC catalog is curated to international cupping standards."
     },
     "filter": {
-      "search": "Search beans, origin, or notes...",
-      "select": "Select Process",
-      "all": "All Processes",
+      "search": "Search beans, city, or notes...",
+      "select": "Select City",
+      "all": "All Cities",
       "empty": "No coffee beans match your filter.",
       "reset": "Reset Filter"
     }

@@ -2,6 +2,9 @@
 
 namespace App\Models;
 
+use App\Enums\CatalogType;
+use App\Enums\OutletCity;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 
 class Catalog extends Model
@@ -16,18 +19,32 @@ class Catalog extends Model
         'rating',
     ];
 
-        // Scope untuk query
-    public function scopeSearch($query, $term)
+    protected function casts(): array
     {
-        return $query->where('name', 'LIKE', "%$term%")
-            ->orWhere('city', 'LIKE', "%$term%")
-            ->orWhere('title', 'LIKE', "%$term%")
-            ->orWhere('subtitle', 'LIKE', "%$term%");
+        return [
+            'city' => OutletCity::class,
+            'type' => CatalogType::class,
+            'rating' => 'float',
+        ];
     }
 
-    public function scopeFilterByCity($query, $city)
+    public function scopeSearch(Builder $query, ?string $term): Builder
     {
-        if (!$city || $city === 'all') {
+        if (blank($term)) {
+            return $query;
+        }
+
+        return $query->where(function (Builder $q) use ($term) {
+            $q->where('name', 'LIKE', "%{$term}%")
+                ->orWhere('city', 'LIKE', "%{$term}%")
+                ->orWhere('title', 'LIKE', "%{$term}%")
+                ->orWhere('subtitle', 'LIKE', "%{$term}%");
+        });
+    }
+
+    public function scopeFilterByCity(Builder $query, ?string $city): Builder
+    {
+        if (blank($city) || $city === 'all') {
             return $query;
         }
 

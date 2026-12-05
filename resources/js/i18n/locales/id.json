@@ -148,9 +148,9 @@
       "description": "Dari Gayo hingga Bajawa, setiap kopi dalam katalog ICC dikurasi dengan standar cupping internasional."
     },
     "filter": {
-      "search": "Cari kopi, origin, atau catatan rasa...",
-      "select": "Pilih Proses",
-      "all": "Semua Proses",
+      "search": "Cari kopi, kota, atau catatan rasa...",
+      "select": "Pilih Kota",
+      "all": "Semua Kota",
       "empty": "Tidak ada biji kopi yang cocok dengan filter Anda.",
       "reset": "Reset Filter"
     }

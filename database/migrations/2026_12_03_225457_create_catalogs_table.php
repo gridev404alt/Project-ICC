@@ -16,10 +16,10 @@ return new class extends Migration
             $table->string('name');
             $table->string('city')->index();
             $table->string('title');
-            $table->string('subtitle');
-            $table->string('type')->index();
+            $table->text('subtitle')->nullable();
+            $table->string('type');
             $table->string('elevation')->nullable();
-            $table->integer('rating')->nullable();
+            $table->decimal('rating', 4, 2)->nullable();
             $table->timestamps();
         });
     }

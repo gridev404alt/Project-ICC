@@ -14,10 +14,10 @@ import { useTranslation } from "../i18n";
 export default function Catalog() {
   const { t } = useTranslation("Catalog");
   const [search, setSearch] = useState("");
-  const [selectedProcess, setSelectedProcess] = useState("all");
+  const [selectedCity, setSelectedCity] = useState("all");
 
-  const processOptions = useMemo(
-    () => [...new Set(Beans.map((bean) => bean.process))],
+  const cityOptions = useMemo(
+    () => [...new Set(Beans.map((bean) => bean.origin))],
     [],
   );
 
@@ -25,20 +25,21 @@ export default function Catalog() {
     const query = search.trim().toLowerCase();
 
     return Beans.filter((bean) => {
-      const matchesProcess = selectedProcess === "all" || bean.process === selectedProcess;
+      const matchesCity = selectedCity === "all" || bean.origin === selectedCity;
       const matchesSearch =
         !query ||
         bean.name.toLowerCase().includes(query) ||
         bean.origin.toLowerCase().includes(query) ||
-        bean.notes.toLowerCase().includes(query);
+        bean.notes.toLowerCase().includes(query) ||
+        bean.process.toLowerCase().includes(query);
 
-      return matchesProcess && matchesSearch;
+      return matchesCity && matchesSearch;
     });
-  }, [search, selectedProcess]);
+  }, [search, selectedCity]);
 
   const handleReset = () => {
     setSearch("");
-    setSelectedProcess("all");
+    setSelectedCity("all");
   };
 
   return (
@@ -62,9 +63,9 @@ export default function Catalog() {
             className="md:col-span-2"
           />
           <SelectFilter
-            value={selectedProcess}
-            onChange={setSelectedProcess}
-            options={processOptions}
+            value={selectedCity}
+            onChange={setSelectedCity}
+            options={cityOptions}
             placeholder={t("filter.select")}
             allLabel={t("filter.all")}
             className="md:col-span-1 md:col-start-4 lg:col-start-6"
