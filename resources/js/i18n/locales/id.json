@@ -126,6 +126,13 @@
       "page": "Gerai Kami",
       "title": "42 outlet dan roastery mitra di seluruh Indonesia",
       "description": "Kunjungi outlet ICC dan mitra roastery kami di kota terdekat dengan standar kualitas Indonesia Coffee Center."
+    },
+    "filter": {
+      "search": "Cari outlet atau alamat...",
+      "select": "Pilih Kota",
+      "all": "Semua Kota",
+      "empty": "Tidak ada outlet yang cocok dengan pencarian Anda.",
+      "reset": "Reset Filter"
     }
   },
 
@@ -139,6 +146,13 @@
       "page": "Katalog",
       "title": "Eksplorasi green beans nusantara",
       "description": "Dari Gayo hingga Bajawa, setiap kopi dalam katalog ICC dikurasi dengan standar cupping internasional."
+    },
+    "filter": {
+      "search": "Cari kopi, origin, atau catatan rasa...",
+      "select": "Pilih Proses",
+      "all": "Semua Proses",
+      "empty": "Tidak ada biji kopi yang cocok dengan filter Anda.",
+      "reset": "Reset Filter"
     }
   },
 
@@ -152,6 +166,13 @@
       "page": "Informasi Berita",
       "title": "Artikel dan Jurnal hari ini",
       "description": "Publikasi reguler seputar tren pasar kopi dunia, riset metode fermentasi terbaru, hingga tips produktivitas bagi petani lokal."
+    },
+    "filter": {
+      "search": "Cari artikel atau topik...",
+      "select": "Pilih Kategori",
+      "all": "Semua Kategori",
+      "empty": "Tidak ada artikel yang cocok dengan pencarian Anda.",
+      "reset": "Reset Filter"
     },
     "link_read": "Baca Artikel"
   },

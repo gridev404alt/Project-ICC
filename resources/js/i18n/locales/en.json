@@ -126,6 +126,13 @@
       "page": "Our Outlet",
       "title": "42 partner outlets and roasteries across Indonesia",
       "description": "Visit ICC outlets and our roastery partners in the nearest city with Indonesian Coffee Center quality standards."
+    },
+    "filter": {
+      "search": "Search outlet or address...",
+      "select": "Select City",
+      "all": "All Cities",
+      "empty": "No outlets match your search.",
+      "reset": "Reset Filter"
     }
   },
 
@@ -139,6 +146,13 @@
       "page": "Catalog",
       "title": "Exploring Nusantara green beans",
       "description": "From Gayo to Bajawa, every coffee in the ICC catalog is curated to international cupping standards."
+    },
+    "filter": {
+      "search": "Search beans, origin, or notes...",
+      "select": "Select Process",
+      "all": "All Processes",
+      "empty": "No coffee beans match your filter.",
+      "reset": "Reset Filter"
     }
   },
 
@@ -152,6 +166,13 @@
       "page": "News Information",
       "title": "Today's Articles and Journals",
       "description": "Regular publications about global coffee market trends, the latest fermentation method research, and productivity tips for local farmers."
+    },
+    "filter": {
+      "search": "Search articles or topics...",
+      "select": "Select Category",
+      "all": "All Categories",
+      "empty": "No articles match your search.",
+      "reset": "Reset Filter"
     },
     "link_read": "Read Article"
   },
